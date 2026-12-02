@@ -620,28 +620,18 @@
     #dash-status { margin-top: 0.65rem; font-size: 0.82rem; font-weight: 600; color: #0f766e; }
 
     /* Plus button for adding projects */
-    .project-plus-wrap {
-      display: flex;
-      justify-content: center;
-      margin: 0.65rem 0 0.35rem;
-    }
-    .project-plus-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      background: #0f766e;
+    .repo-add-row { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.6rem; }
+    .repo-plus-btn {
+      background: #111111;
       color: #ffffff;
       border: none;
-      border-radius: 10px;
-      padding: 0.7rem 1.15rem;
-      font-size: 0.85rem;
+      border-radius: 8px;
+      padding: 0.65rem 0.95rem;
+      font-size: 1rem;
       font-weight: 800;
       cursor: pointer;
-      box-shadow: 0 8px 20px rgba(15, 118, 110, 0.25);
+      line-height: 1;
     }
-    .project-plus-btn:hover { background: #0d5f59; }
-    .project-plus-btn .plus-sign { font-size: 1.05rem; line-height: 1; }
   </style>
 </head>
 <body>
@@ -838,4 +828,5 @@
           <div class="field"><label>Project / Doc Title</label><input type="text" id="repo-title" placeholder="e.g., Verae POS Architecture" /></div>
           <div class="field"><label>Category Tag</label><input type="text" id="repo-tag" placeholder="e.g., Desktop / Docs" /></div>
         </div>
-        <div class="field"><label>
+        <div class="field"><label>Optional GitHub / External URL</label><input type="url" id="repo-url" placeholder="https://github.com/..." /></div>
+       
