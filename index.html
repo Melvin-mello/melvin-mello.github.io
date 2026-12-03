@@ -371,6 +371,65 @@
     .media-card h4 { font-size: 0.98rem; margin-bottom: 0.3rem; }
     .media-card p { font-size: 0.83rem; color: var(--ink-muted); }
 
+    /* CV Section */
+    .cv-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media (min-width: 820px) {
+      .cv-layout { grid-template-columns: 1.35fr 0.85fr; align-items: start; }
+    }
+    .cv-panel {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .cv-panel-title {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .cv-item {
+      padding-bottom: 0.9rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .cv-item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .cv-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .cv-role { font-size: 0.96rem; font-weight: 700; color: var(--ink-dark); }
+    .cv-period { font-size: 0.75rem; font-weight: 700; color: var(--ink-muted); }
+    .cv-org { font-size: 0.82rem; font-weight: 600; color: var(--accent); margin-top: 0.1rem; }
+    .cv-desc { font-size: 0.84rem; color: var(--ink-muted); margin-top: 0.35rem; }
+    .cv-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .cv-skill-tag {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.28rem 0.65rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-dark);
+    }
+
     /* Footer */
     footer.dark-footer { background: var(--bg-dark); color: var(--ink-light); padding: 3.25rem 0 2rem; margin-top: 2rem; }
     .footer-cta-row {
@@ -718,6 +777,17 @@
     </div>
   </section>
 
+  <!-- CV / Resume Section -->
+  <section class="block-section" id="cv-section">
+    <div class="container">
+      <div class="two-col-header">
+        <h2 class="section-h2" id="v-cv-heading">Curriculum Vitae</h2>
+        <p class="section-sub" id="v-cv-summary"></p>
+      </div>
+      <div id="v-cv-content"></div>
+    </div>
+  </section>
+
   <footer class="dark-footer" id="contact">
     <div class="container">
       <div class="footer-cta-row">
@@ -851,6 +921,24 @@
       </div>
       <div id="dyn-media"></div>
 
+      <!-- CV / Resume Builder -->
+      <div class="section-sep"><span>CV / Resume Details</span></div>
+      <div class="field"><label>CV Section Heading</label><input type="text" id="in-cv-heading" /></div>
+      <div class="field"><label>CV Headline / Summary</label><textarea id="in-cv-summary" placeholder="Short professional summary shown on the homepage CV section..."></textarea></div>
+      <div class="field"><label>Skills (Comma Separated)</label><input type="text" id="in-cv-skills" placeholder="e.g., JavaScript, Node.js, Electron, Prisma" /></div>
+
+      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;">
+        <span>CV Experience</span>
+        <button type="button" class="mini-add" onclick="addCvExperienceRow()">+ Add Experience</button>
+      </div>
+      <div id="dyn-cv-experience"></div>
+
+      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;">
+        <span>CV Education</span>
+        <button type="button" class="mini-add" onclick="addCvEducationRow()">+ Add Education</button>
+      </div>
+      <div id="dyn-cv-education"></div>
+
       <div class="section-sep"><span>Footer & Contact</span></div>
       <div class="grid-2">
         <div class="field"><label>Footer CTA Text</label><input type="text" id="in-footer-cta" /></div>
@@ -918,6 +1006,27 @@
           { img: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80", title: "Focused Strategy & Audits", desc: "Pinpoint bottlenecks fast and build a clear weekly execution roadmap." },
           { img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80", title: "Consistent Accountability", desc: "Lock in repeatable routines so progress compounds every single week." }
         ],
+        cv: {
+          heading: "Curriculum Vitae",
+          summary: "Certified mindset and performance coach focused on executive clarity, habit architecture, and high-trust client transformations.",
+          skills: ["1:1 Coaching", "Habit Architecture", "Leadership Clarity", "Public Speaking"],
+          experience: [
+            {
+              role: "Lead Performance Coach",
+              org: "MindEdge Advisory",
+              period: "2020 - Present",
+              desc: "Guided founders and senior professionals through structured execution routines and decision clarity."
+            }
+          ],
+          education: [
+            {
+              degree: "Certified Performance & Mindset Practitioner",
+              institution: "International Coaching Institute",
+              period: "2018",
+              desc: "Behavioral change frameworks and structured goal-setting systems."
+            }
+          ]
+        },
         footerCta: "Contact Me · Let's Build",
         footerEmail: "hello@example.com",
         footerCopy: "© 2026 MindEdge. All rights reserved."
@@ -952,6 +1061,27 @@
           { img: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80", title: "Rapid Prototyping & Iteration", desc: "Test core flows early and refine interfaces with real usage." },
           { img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80", title: "Production Polish & Export", desc: "Keep code portable, readable, and easy to update anytime." }
         ],
+        cv: {
+          heading: "Curriculum Vitae",
+          summary: "Full-stack web and desktop developer building point-of-sale tools, multi-vendor marketplaces, and data-backed applications.",
+          skills: ["JavaScript", "Node.js", "Electron", "Tailwind CSS", "Prisma", "SQL"],
+          experience: [
+            {
+              role: "Full-Stack & Desktop Application Builder",
+              org: "Independent / Studio // 01",
+              period: "2024 - Present",
+              desc: "Built desktop POS inventory systems, marketplace workflows, and custom web integrations."
+            }
+          ],
+          education: [
+            {
+              degree: "Self-Directed Systems & Software Engineering",
+              institution: "Applied Builds & Documentation",
+              period: "Ongoing",
+              desc: "Hands-on architecture across web frontends, backend APIs, and relational databases."
+            }
+          ]
+        },
         footerCta: "Let's Build Something Solid",
         footerEmail: "hello@example.com",
         footerCopy: "© 2026 Melvin. Built from first principles."
@@ -974,6 +1104,13 @@
         methodPill: "",
         methodTitle: "",
         media: [],
+        cv: {
+          heading: "Curriculum Vitae",
+          summary: "",
+          skills: [],
+          experience: [],
+          education: []
+        },
         footerCta: "Get In Touch",
         footerEmail: "",
         footerCopy: ""
@@ -1076,6 +1213,77 @@
         .join("")}</div>`;
     }
 
+    function renderCvSection(cvObj) {
+      const cv = cvObj || { heading: "Curriculum Vitae", summary: "", skills: [], experience: [], education: [] };
+      document.getElementById("v-cv-heading").innerText = cv.heading || "Curriculum Vitae";
+      document.getElementById("v-cv-summary").innerText = cv.summary || "";
+
+      const container = document.getElementById("v-cv-content");
+      const expList = Array.isArray(cv.experience) ? cv.experience.filter(e => e.role || e.org || e.desc || e.period) : [];
+      const eduList = Array.isArray(cv.education) ? cv.education.filter(e => e.degree || e.institution || e.desc || e.period) : [];
+      const skillsList = Array.isArray(cv.skills) ? cv.skills.filter(s => s && s.trim()) : [];
+
+      if (!cv.summary && !expList.length && !eduList.length && !skillsList.length) {
+        container.innerHTML = `<div class="empty-repos">No CV details added yet. Double-tap the top-left brand and enter your 16-digit passcode to add your CV details.</div>`;
+        return;
+      }
+
+      const expHtml = expList.length
+        ? expList
+            .map(
+              item => `
+              <div class="cv-item">
+                <div class="cv-item-top">
+                  <span class="cv-role">${escapeHtml(item.role)}</span>
+                  ${item.period ? `<span class="cv-period">${escapeHtml(item.period)}</span>` : ""}
+                </div>
+                ${item.org ? `<div class="cv-org">${escapeHtml(item.org)}</div>` : ""}
+                ${item.desc ? `<p class="cv-desc">${escapeHtml(item.desc)}</p>` : ""}
+              </div>`
+            )
+            .join("")
+        : `<p class="repo-notes">No work experience listed.</p>`;
+
+      const eduHtml = eduList.length
+        ? eduList
+            .map(
+              item => `
+              <div class="cv-item">
+                <div class="cv-item-top">
+                  <span class="cv-role">${escapeHtml(item.degree)}</span>
+                  ${item.period ? `<span class="cv-period">${escapeHtml(item.period)}</span>` : ""}
+                </div>
+                ${item.institution ? `<div class="cv-org">${escapeHtml(item.institution)}</div>` : ""}
+                ${item.desc ? `<p class="cv-desc">${escapeHtml(item.desc)}</p>` : ""}
+              </div>`
+            )
+            .join("")
+        : `<p class="repo-notes">No education listed.</p>`;
+
+      const skillsHtml = skillsList.length
+        ? `<div class="cv-skills">${skillsList.map(sk => `<span class="cv-skill-tag">${escapeHtml(sk.trim())}</span>`).join("")}</div>`
+        : `<p class="repo-notes">No skills listed.</p>`;
+
+      container.innerHTML = `
+        <div class="cv-layout">
+          <div class="cv-panel">
+            <div class="cv-panel-title">Experience</div>
+            ${expHtml}
+          </div>
+          <div style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div class="cv-panel">
+              <div class="cv-panel-title">Education</div>
+              ${eduHtml}
+            </div>
+            <div class="cv-panel">
+              <div class="cv-panel-title">Skills</div>
+              ${skillsHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     function renderSite(data) {
       document.getElementById("v-brand").innerText = data.brand || "";
       document.getElementById("v-giant-text").innerText = data.giantText || "";
@@ -1132,6 +1340,8 @@
           </article>
         `)
         .join("");
+
+      renderCvSection(data.cv);
     }
 
     /* Hidden Trigger & 16-Digit Passcode Logic */
@@ -1210,6 +1420,19 @@
       document.getElementById("in-footer-cta").value = data.footerCta || "";
       document.getElementById("in-footer-email").value = data.footerEmail || "";
       document.getElementById("in-footer-copy").value = data.footerCopy || "";
+
+      const cv = data.cv || {};
+      document.getElementById("in-cv-heading").value = cv.heading || "Curriculum Vitae";
+      document.getElementById("in-cv-summary").value = cv.summary || "";
+      document.getElementById("in-cv-skills").value = (cv.skills || []).join(", ");
+
+      const expWrap = document.getElementById("dyn-cv-experience");
+      expWrap.innerHTML = "";
+      (cv.experience || []).forEach(ex => addCvExperienceRow(ex.role, ex.org, ex.period, ex.desc));
+
+      const eduWrap = document.getElementById("dyn-cv-education");
+      eduWrap.innerHTML = "";
+      (cv.education || []).forEach(ed => addCvEducationRow(ed.degree, ed.institution, ed.period, ed.desc));
 
       const statsWrap = document.getElementById("dyn-stats");
       statsWrap.innerHTML = "";
@@ -1305,6 +1528,36 @@
         .join("");
     }
 
+    function addCvExperienceRow(role = "", org = "", period = "", desc = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field"><label>Role / Title</label><input type="text" class="cv-ex-role" value="${escapeAttr(role)}" /></div>
+          <div class="field"><label>Organization / Company</label><input type="text" class="cv-ex-org" value="${escapeAttr(org)}" /></div>
+        </div>
+        <div class="field"><label>Period</label><input type="text" class="cv-ex-period" value="${escapeAttr(period)}" placeholder="e.g., 2024 - Present" /></div>
+        <div class="field" style="margin-bottom:0;"><label>Details</label><input type="text" class="cv-ex-desc" value="${escapeAttr(desc)}" /></div>
+      `;
+      document.getElementById("dyn-cv-experience").appendChild(div);
+    }
+
+    function addCvEducationRow(degree = "", institution = "", period = "", desc = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field"><label>Degree / Program</label><input type="text" class="cv-ed-degree" value="${escapeAttr(degree)}" /></div>
+          <div class="field"><label>Institution / School</label><input type="text" class="cv-ed-inst" value="${escapeAttr(institution)}" /></div>
+        </div>
+        <div class="field"><label>Period</label><input type="text" class="cv-ed-period" value="${escapeAttr(period)}" placeholder="e.g., 2020 - 2023" /></div>
+        <div class="field" style="margin-bottom:0;"><label>Notes</label><input type="text" class="cv-ed-desc" value="${escapeAttr(desc)}" /></div>
+      `;
+      document.getElementById("dyn-cv-education").appendChild(div);
+    }
+
     function addMetricRow(num = "", lbl = "") {
       const div = document.createElement("div");
       div.className = "dyn-row";
@@ -1379,6 +1632,23 @@
           title: r.querySelector(".md-title").value,
           desc: r.querySelector(".md-desc").value
         })),
+        cv: {
+          heading: document.getElementById("in-cv-heading").value,
+          summary: document.getElementById("in-cv-summary").value,
+          skills: document.getElementById("in-cv-skills").value.split(",").map(s => s.trim()).filter(Boolean),
+          experience: Array.from(document.querySelectorAll("#dyn-cv-experience .dyn-row")).map(r => ({
+            role: r.querySelector(".cv-ex-role").value,
+            org: r.querySelector(".cv-ex-org").value,
+            period: r.querySelector(".cv-ex-period").value,
+            desc: r.querySelector(".cv-ex-desc").value
+          })),
+          education: Array.from(document.querySelectorAll("#dyn-cv-education .dyn-row")).map(r => ({
+            degree: r.querySelector(".cv-ed-degree").value,
+            institution: r.querySelector(".cv-ed-inst").value,
+            period: r.querySelector(".cv-ed-period").value,
+            desc: r.querySelector(".cv-ed-desc").value
+          }))
+        },
         footerCta: document.getElementById("in-footer-cta").value,
         footerEmail: document.getElementById("in-footer-email").value,
         footerCopy: document.getElementById("in-footer-copy").value
