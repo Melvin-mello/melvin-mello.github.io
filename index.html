@@ -1,16 +1,1856 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title id="page-title">NdewaTech: MELVIN NDERITU MAINA</title>
-  <meta name="google-site-verification" content="8kMCUqnX2bmMYxZUFR8nuWRH59Lh609I1rCk58VED7U" />
-  <meta name="description" content="NdewaTech — portfolio of Melvin Nderitu Maina, full-stack web and desktop developer." />
-  <meta property="og:title" content="NdewaTech: MELVIN NDERITU MAINA" />
-  <meta property="og:description" content="Portfolio of Melvin Nderitu Maina — full-stack web and desktop developer." />
-  <meta property="og:type" content="website" />
-</head>
-<body>
-  <noscript>This portfolio requires JavaScript.</noscript>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="page-title">NdewaTech | MELVIN NDERITU MAINA</title>
+  <meta name="google-site-verification" content="8kMCUqnX2bmMYxZUFR8nuWRH59Lh609I1rCk58VED7U">
+  <meta name="description" content="Portfolio of Melvin — full-stack web and desktop developer showcasing projects, technical notes, and interactive builds.">
+<meta property="og:title" content="Melvin | Full-Stack Web &amp; Desktop Developer">
+<meta property="og:description" content="Portfolio of Melvin — full-stack web and desktop developer showcasing projects, technical notes, and interactive builds.">
+<meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-soft: #f7f7f5;
+      --bg-dark: #09090b;
+      --ink-dark: #111111;
+      --ink-muted: #555555;
+      --ink-light: #ffffff;
+      --accent: #0f766e;
+      --accent-warm: #f59e0b;
+      --border: #e5e5e5;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-white);
+      color: var(--ink-dark);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
+
+    /* Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.9rem 1.5rem;
+      max-width: 1120px;
+      margin: 0 auto;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: -0.02em;
+      color: var(--ink-dark);
+      text-decoration: none;
+      user-select: none;
+      cursor: pointer;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--ink-dark);
+      display: inline-block;
+    }
+
+    .pill-cta {
+      background: var(--ink-dark);
+      color: #ffffff;
+      border: none;
+      border-radius: 999px;
+      padding: 0.48rem 0.95rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #fde6d8 0%, #f7d9c4 42%, #f4f1ee 100%);
+      padding: 2.25rem 0 0;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top-note {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 0.5rem;
+      position: relative;
+      z-index: 4;
+    }
+
+    .hero-side-quote {
+      max-width: 230px;
+      font-size: 0.74rem;
+      line-height: 1.4;
+      color: #3f3f46;
+      text-align: right;
+    }
+
+    .hero-stage {
+      position: relative;
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    .giant-wordmark {
+      position: relative;
+      z-index: 1;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+      line-height: 0.88;
+      color: #c86d51;
+      opacity: 0.72;
+      font-size: clamp(3.2rem, 14vw, 9.2rem);
+      text-align: center;
+      user-select: none;
+      padding-bottom: 2.25rem;
+      width: 100%;
+    }
+
+    .portrait-wrap {
+      position: relative;
+      z-index: 2;
+      margin-top: -2.6rem;
+      width: min(310px, 76vw);
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+
+    .portrait-wrap img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 18px 18px 0 0;
+      display: block;
+    }
+
+    .role-badges {
+      position: absolute;
+      left: 0;
+      bottom: 2.2rem;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .role-badge {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink-dark);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.32rem 0.7rem;
+      border-radius: 6px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      width: fit-content;
+    }
+
+    .role-badge:nth-child(2) { margin-left: 1.1rem; }
+    .role-badge:nth-child(3) { margin-left: 0.4rem; }
+
+    /* Statement & Metrics */
+    .statement-section { padding: 3rem 0 2.5rem; border-bottom: 1px solid var(--border); }
+
+    .lead-statement {
+      max-width: 720px;
+      font-size: clamp(1.35rem, 3.2vw, 2.05rem);
+      font-weight: 700;
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+      color: var(--ink-dark);
+      margin-bottom: 2.25rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem 1.25rem;
+    }
+
+    @media (min-width: 720px) {
+      .stats-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .stat-num { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.03em; color: var(--ink-dark); }
+    .stat-lbl { font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.15rem; }
+
+    /* Content Blocks */
+    .block-section { padding: 3rem 0; border-bottom: 1px solid var(--border); }
+
+    .two-col-header {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .two-col-header { grid-template-columns: 1.05fr 1fr; align-items: start; }
+    }
+
+    .section-h2 { font-size: clamp(1.45rem, 3vw, 2.1rem); font-weight: 800; line-height: 1.18; letter-spacing: -0.025em; }
+    .section-sub { font-size: 0.9rem; color: var(--ink-muted); }
+
+    .cards-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; }
+
+    .card-light {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .card-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #ccfbf1;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card-light h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .card-light p { font-size: 0.85rem; color: var(--ink-muted); }
+
+    /* GitHub-Style Projects & Documents Showcase */
+    .repo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+      margin-top: 1.25rem;
+    }
+
+    .repo-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .repo-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .repo-title { font-size: 1rem; font-weight: 800; color: var(--ink-dark); }
+    .repo-tag {
+      background: #e6f4f1;
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .repo-notes { font-size: 0.84rem; color: var(--ink-muted); }
+
+    .repo-files {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.65rem;
+    }
+
+    .repo-file-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      background: #ffffff;
+      border: 1px solid #ececec;
+      border-radius: 7px;
+      padding: 0.42rem 0.6rem;
+      font-size: 0.78rem;
+    }
+
+    .repo-file-name {
+      font-weight: 600;
+      color: var(--ink-dark);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .repo-file-meta { color: #71717a; font-size: 0.7rem; white-space: nowrap; }
+
+    .repo-file-actions { display: flex; gap: 0.35rem; flex-shrink: 0; }
+
+    .mini-link, .mini-btn {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.22rem 0.5rem;
+      border-radius: 5px;
+      text-decoration: none;
+      border: 1px solid #d4d4d8;
+      background: #f4f4f5;
+      color: #111111;
+      cursor: pointer;
+    }
+
+    .repo-footer-link {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .empty-repos {
+      background: var(--bg-soft);
+      border: 1px dashed #d4d4d8;
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .method-banner { text-align: center; max-width: 580px; margin: 0 auto 2rem; }
+    .method-pill {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+    .media-card { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; }
+    .media-card img { width: 100%; height: 165px; object-fit: cover; border-radius: 8px; margin-bottom: 0.75rem; display: block; }
+    .media-card h4 { font-size: 0.98rem; margin-bottom: 0.3rem; }
+    .media-card p { font-size: 0.83rem; color: var(--ink-muted); }
+
+    /* CV Section */
+    .cv-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media (min-width: 820px) {
+      .cv-layout { grid-template-columns: 1.35fr 0.85fr; align-items: start; }
+    }
+    .cv-panel {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .cv-panel-title {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 0.85rem;
+    }
+    .cv-item {
+      padding-bottom: 0.9rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .cv-item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .cv-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .cv-role { font-size: 0.96rem; font-weight: 700; color: var(--ink-dark); }
+    .cv-period { font-size: 0.75rem; font-weight: 700; color: var(--ink-muted); }
+    .cv-org { font-size: 0.82rem; font-weight: 600; color: var(--accent); margin-top: 0.1rem; }
+    .cv-desc { font-size: 0.84rem; color: var(--ink-muted); margin-top: 0.35rem; }
+    .cv-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .cv-skill-tag {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.28rem 0.65rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-dark);
+    }
+
+    /* Footer */
+    footer.dark-footer { background: var(--bg-dark); color: var(--ink-light); padding: 3.25rem 0 2rem; margin-top: 2rem; }
+    .footer-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .footer-big { font-size: clamp(1.6rem, 4vw, 2.5rem); font-weight: 800; letter-spacing: -0.025em; }
+    .footer-btn { background: var(--accent-warm); color: #111111; font-weight: 700; font-size: 0.85rem; padding: 0.7rem 1.25rem; border-radius: 999px; text-decoration: none; }
+    .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 1.5rem; font-size: 0.78rem; color: #a1a1aa; }
+
+    /* 16-Digit Passcode Gate Modal */
+    #auth-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(9, 9, 11, 0.9);
+      backdrop-filter: blur(8px);
+      padding: 1rem;
+      align-items: center;
+      justify-content: center;
+    }
+    #auth-modal.open { display: flex; }
+
+    .auth-box {
+      width: 100%;
+      max-width: 400px;
+      background: #18181b;
+      color: #f4f4f5;
+      border: 1px solid #27272a;
+      border-radius: 14px;
+      padding: 1.65rem;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .auth-box h3 { font-size: 1.1rem; margin-bottom: 0.35rem; color: #ffffff; }
+    .auth-box p { font-size: 0.82rem; color: #a1a1aa; margin-bottom: 1rem; }
+
+    #pin-16 {
+      width: 100%;
+      padding: 0.7rem;
+      border-radius: 8px;
+      border: 1px solid #3f3f46;
+      background: #09090b;
+      color: #ffffff;
+      font-family: monospace;
+      font-size: 1rem;
+      text-align: center;
+      letter-spacing: 0.14em;
+      margin-bottom: 0.5rem;
+    }
+
+    #pin-counter { font-size: 0.74rem; color: #a1a1aa; margin-bottom: 0.85rem; }
+    #auth-error { font-size: 0.78rem; color: #f87171; min-height: 1.2em; margin-top: 0.5rem; }
+
+    .auth-btns { display: flex; gap: 0.5rem; }
+    .auth-btns button {
+      flex: 1;
+      padding: 0.65rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-unlock { background: #38bdf8; color: #09090b; }
+    .btn-cancel { background: #27272a; color: #f4f4f5; }
+
+    /* File Viewer Modal */
+    #file-viewer-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 220;
+      background: rgba(9, 9, 11, 0.9);
+      padding: 1rem;
+      align-items: center;
+      justify-content: center;
+    }
+    #file-viewer-modal.open { display: flex; }
+
+    .viewer-box {
+      width: 100%;
+      max-width: 720px;
+      max-height: 85vh;
+      background: #18181b;
+      color: #f4f4f5;
+      border: 1px solid #3f3f46;
+      border-radius: 12px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .viewer-head { display: flex; justify-content: space-between; align-items: center; }
+    .viewer-head h4 { font-size: 0.92rem; color: #38bdf8; }
+    #viewer-content {
+      background: #09090b;
+      border: 1px solid #27272a;
+      border-radius: 8px;
+      padding: 0.85rem;
+      overflow: auto;
+      font-family: monospace;
+      font-size: 0.78rem;
+      white-space: pre-wrap;
+      color: #e4e4e7;
+      flex: 1;
+    }
+
+    /* Master Dashboard Overlay */
+    #dashboard-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(9, 9, 11, 0.92);
+      backdrop-filter: blur(6px);
+      overflow-y: auto;
+      padding: 1rem;
+    }
+    #dashboard-modal.open { display: block; }
+
+    .dash-panel {
+      max-width: 780px;
+      margin: 1rem auto 3rem;
+      background: #ffffff;
+      color: #111111;
+      border-radius: 14px;
+      padding: 1.4rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .dash-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 0.9rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #e5e7eb;
+      gap: 0.5rem;
+    }
+
+    .dash-head h2 { font-size: 1.05rem; }
+    .dash-close { background: #f3f4f6; border: none; padding: 0.4rem 0.75rem; border-radius: 8px; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+
+    .preset-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    .preset-chip {
+      background: #f3f4f6;
+      border: 1px solid #d1d5db;
+      color: #111111;
+      border-radius: 999px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .photo-box {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      border-radius: 10px;
+      padding: 0.9rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .photo-box .box-title {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.45rem;
+    }
+
+    .field { margin-bottom: 0.8rem; }
+    .field label { display: block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: #4b5563; margin-bottom: 0.25rem; }
+    .field input, .field textarea {
+      width: 100%;
+      padding: 0.55rem 0.7rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: #111111;
+      background: #ffffff;
+    }
+    .field textarea { min-height: 60px; resize: vertical; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; }
+    .section-sep {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #0f766e;
+      margin: 1.15rem 0 0.65rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .mini-add {
+      background: #ccfbf1;
+      color: #0f766e;
+      border: 1px solid #99f6e4;
+      border-radius: 6px;
+      padding: 0.25rem 0.6rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .dyn-row {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 0.75rem;
+      margin-bottom: 0.6rem;
+      position: relative;
+    }
+
+    .dyn-remove {
+      background: #fee2e2;
+      color: #991b1b;
+      border: none;
+      border-radius: 5px;
+      padding: 0.2rem 0.5rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      cursor: pointer;
+      float: right;
+    }
+
+    .dash-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+    .btn-save { background: #111111; color: #ffffff; border: none; padding: 0.65rem 1.1rem; border-radius: 8px; font-weight: 700; font-size: 0.84rem; cursor: pointer; }
+    .btn-copy { background: #0f766e; color: #ffffff; border: none; padding: 0.65rem 1.1rem; border-radius: 8px; font-weight: 700; font-size: 0.84rem; cursor: pointer; }
+    .btn-ghost { background: #f3f4f6; color: #111111; border: 1px solid #d1d5db; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer; }
+
+    #dash-status { margin-top: 0.65rem; font-size: 0.82rem; font-weight: 600; color: #0f766e; }
+
+    /* Plus button for adding projects */
+    .repo-add-row { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.6rem; }
+    .repo-plus-btn {
+      background: #111111;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.65rem 0.95rem;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      line-height: 1;
+    }
+  </style>
+<script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script></head>
+<body __processed_2cae9294-da1a-441c-98a0-95718418b6d6__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjMuMCIsInNjb3JlIjoyMDMwMDB9XQ==" __processed_ed4c6458-9fae-4aaa-83e2-2ea81793aaa0__="true">
+
+  <header class="topbar">
+    <div class="topbar-inner" bis_skin_checked="1">
+      <div class="brand" id="secret-trigger" title="Double-tap to unlock editor" bis_skin_checked="1">
+        <span class="brand-dot"></span>
+        <span id="v-brand">NdewaTech</span>
+      </div>
+      <a href="#contact" class="pill-cta" id="v-nav-cta">Start a Project</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container" bis_skin_checked="1">
+      <div class="hero-top-note" bis_skin_checked="1">
+        <div class="hero-side-quote" id="v-hero-note" bis_skin_checked="1">Shipping fast web marketplaces, desktop tools, and resilient databases from first principles.</div>
+      </div>
+
+      <div class="hero-stage" bis_skin_checked="1">
+        <div class="giant-wordmark" id="v-giant-text" bis_skin_checked="1">MELVIN NDERITU MAINA</div>
+
+        <div class="role-badges" id="v-roles" bis_skin_checked="1"><span class="role-badge">Full-Stack Engineer</span><span class="role-badge">Desktop Systems</span><span class="role-badge">Product Builder</span></div>
+
+        <div class="portrait-wrap" bis_skin_checked="1">
+          <img id="v-portrait" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Profile Portrait" style="display: none;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement-section">
+    <div class="container" bis_skin_checked="1">
+      <h1 class="lead-statement" id="v-statement">I build practical software products—from multi-vendor marketplaces and real-time POS systems to fast cross-platform interfaces.</h1>
+      <div class="stats-grid" id="v-stats" bis_skin_checked="1"><div><div class="stat-num">Node + JS</div><div class="stat-lbl">Core Stack</div></div><div><div class="stat-num">Electron</div><div class="stat-lbl">Desktop Apps</div></div><div><div class="stat-num">Prisma</div><div class="stat-lbl">Data Layer</div></div><div><div class="stat-num">100%</div><div class="stat-lbl">Hands-On Execution</div></div></div>
+    </div>
+  </section>
+
+  <section class="block-section" id="challenges">
+    <div class="container" bis_skin_checked="1">
+      <div class="two-col-header" bis_skin_checked="1">
+        <h2 class="section-h2" id="v-pain-title">What I Build &amp; Solve</h2>
+        <p class="section-sub" id="v-pain-sub">Clean architecture, fast feedback loops, and software designed for real everyday operations.</p>
+      </div>
+      <div class="cards-3" id="v-cards" bis_skin_checked="1">
+          <article class="card-light">
+            <div class="card-icon">01</div>
+            <h3>Desktop POS &amp; Inventory</h3>
+            <p>Real-time stock tracking and fast order workflows built for reliability.</p>
+          </article>
+        
+          <article class="card-light">
+            <div class="card-icon">02</div>
+            <h3>Multi-Vendor Marketplace</h3>
+            <p>Niche storefronts, merchant profiles, stories, subscriptions, and chat.</p>
+          </article>
+        
+          <article class="card-light">
+            <div class="card-icon">03</div>
+            <h3>Lean Cross-Platform UI</h3>
+            <p>Responsive layouts styled with Tailwind CSS and sharp system typography.</p>
+          </article>
+        </div>
+    </div>
+  </section>
+
+  <!-- GitHub-Style Projects & Documents Section -->
+  <section class="block-section" id="projects-docs">
+    <div class="container" bis_skin_checked="1">
+      <div class="two-col-header" bis_skin_checked="1">
+        <h2 class="section-h2" id="v-repos-heading">Projects &amp; Documents</h2>
+        <p class="section-sub" id="v-repos-sub">Attached project files, technical notes, specs, and repository links.</p>
+      </div>
+      <div id="v-repos" bis_skin_checked="1"><div class="empty-repos">No projects or documents attached yet. Double-tap the top-left brand and enter your 16-digit passcode to attach files and repositories.</div></div>
+    </div>
+  </section>
+
+  <section class="block-section" id="method">
+    <div class="container" bis_skin_checked="1">
+      <div class="method-banner" bis_skin_checked="1">
+        <span class="method-pill" id="v-method-pill">Execution Workflow</span>
+        <h2 class="section-h2" id="v-method-title">From Idea to Working Build Without Bloat</h2>
+      </div>
+      <div class="media-grid" id="v-media" bis_skin_checked="1">
+          <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Rapid Prototyping &amp; Iteration">
+            <h4>Rapid Prototyping &amp; Iteration</h4>
+            <p>Test core flows early and refine interfaces with real usage.</p>
+          </article>
+        
+          <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Production Polish &amp; Export">
+            <h4>Production Polish &amp; Export</h4>
+            <p>Keep code portable, readable, and easy to update anytime.</p>
+          </article>
+        </div>
+    </div>
+  </section>
+
+  <!-- CV / Resume Section -->
+  <section class="block-section" id="cv-section">
+    <div class="container" bis_skin_checked="1">
+      <div class="two-col-header" bis_skin_checked="1">
+        <h2 class="section-h2" id="v-cv-heading">Curriculum Vitae</h2>
+        <p class="section-sub" id="v-cv-summary">Full-stack web and desktop developer building point-of-sale tools, multi-vendor marketplaces, and data-backed applications.</p>
+      </div>
+      <div id="v-cv-content" bis_skin_checked="1">
+        <div class="cv-layout">
+          <div class="cv-panel">
+            <div class="cv-panel-title">Experience</div>
+            
+              <div class="cv-item">
+                <div class="cv-item-top">
+                  <span class="cv-role">Full-Stack &amp; Desktop Application Builder</span>
+                  <span class="cv-period">2024 - Present</span>
+                </div>
+                <div class="cv-org">Independent / Studio // 01</div>
+                <p class="cv-desc">Built desktop POS inventory systems, marketplace workflows, and custom web integrations.</p>
+              </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div class="cv-panel">
+              <div class="cv-panel-title">Education</div>
+              
+              <div class="cv-item">
+                <div class="cv-item-top">
+                  <span class="cv-role">Self-Directed Systems &amp; Software Engineering</span>
+                  <span class="cv-period">Ongoing</span>
+                </div>
+                <div class="cv-org">Applied Builds &amp; Documentation</div>
+                <p class="cv-desc">Hands-on architecture across web frontends, backend APIs, and relational databases.</p>
+              </div>
+            </div>
+            <div class="cv-panel">
+              <div class="cv-panel-title">Skills</div>
+              <div class="cv-skills"><span class="cv-skill-tag">JavaScript</span><span class="cv-skill-tag">Node.js</span><span class="cv-skill-tag">Electron</span><span class="cv-skill-tag">Tailwind CSS</span><span class="cv-skill-tag">Prisma</span><span class="cv-skill-tag">SQL</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="dark-footer" id="contact">
+    <div class="container" bis_skin_checked="1">
+      <div class="footer-cta-row" bis_skin_checked="1">
+        <div class="footer-big" id="v-footer-cta" bis_skin_checked="1">Let's Build Something Solid</div>
+        <a href="mailto:mainamelvin18@gmail.com" class="footer-btn" id="v-footer-link">Get In Touch</a>
+      </div>
+      <div class="footer-bottom" bis_skin_checked="1">
+        <span id="v-footer-copy">© 2026 Melvin. Built from first principles.</span>
+        <span id="v-footer-email">mainamelvin18@gmail.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 16-Digit Passcode Gate -->
+  <div id="auth-modal" bis_skin_checked="1" class="">
+    <div class="auth-box" bis_skin_checked="1">
+      <h3>Master Editor Lock</h3>
+      <p>Enter your 16-digit numeric passcode to unlock editing.</p>
+      <input type="password" id="pin-16" inputmode="numeric" maxlength="16" placeholder="0000000000000000" oninput="updatePinCounter()" onkeydown="if(event.key==='Enter') verify16DigitPin()">
+      <div id="pin-counter" bis_skin_checked="1">16 / 16 digits</div>
+      <div class="auth-btns" bis_skin_checked="1">
+        <button type="button" class="btn-cancel" onclick="closeAuthModal()">Cancel</button>
+        <button type="button" class="btn-unlock" onclick="verify16DigitPin()">Unlock</button>
+      </div>
+      <div id="auth-error" bis_skin_checked="1"></div>
+    </div>
+  </div>
+
+  <!-- Attachment Preview Modal -->
+  <div id="file-viewer-modal" bis_skin_checked="1">
+    <div class="viewer-box" bis_skin_checked="1">
+      <div class="viewer-head" bis_skin_checked="1">
+        <h4 id="viewer-title">File Preview</h4>
+        <button type="button" class="btn-cancel" style="padding:0.35rem 0.7rem; border:none; border-radius:6px; cursor:pointer;" onclick="closeFileViewer()">Close</button>
+      </div>
+      <div id="viewer-content" bis_skin_checked="1"></div>
+    </div>
+  </div>
+
+  <!-- Master Dashboard -->
+  <div id="dashboard-modal" bis_skin_checked="1" class="">
+    <div class="dash-panel" bis_skin_checked="1">
+      <div class="dash-head" bis_skin_checked="1">
+        <h2>Master Site Dashboard</h2>
+        <button class="dash-close" onclick="lockAndCloseDashboard()">Lock &amp; Close</button>
+      </div>
+
+      <div class="preset-bar" bis_skin_checked="1">
+        <button type="button" class="preset-chip" onclick="loadPreset('builder')">Preset: Software / Builder</button>
+        <button type="button" class="preset-chip" onclick="loadPreset('coach')">Preset: Coach / Mentor</button>
+        <button type="button" class="preset-chip" onclick="loadPreset('blank')">Blank Slate</button>
+      </div>
+
+      <div class="photo-box" bis_skin_checked="1">
+        <span class="box-title">Your Portrait Photo</span>
+        <div class="field" bis_skin_checked="1">
+          <label>Pick Image From Phone / Device</label>
+          <input type="file" accept="image/*" onchange="handlePhotoFile(event)">
+        </div>
+        <div class="field" style="margin-bottom: 0;" bis_skin_checked="1">
+          <label>Or Image URL / Local Filename (e.g., ./me.jpg)</label>
+          <input type="text" id="in-portrait-url">
+        </div>
+      </div>
+
+      <div class="grid-2" bis_skin_checked="1">
+        <div class="field" bis_skin_checked="1"><label>Brand Name</label><input type="text" id="in-brand"></div>
+        <div class="field" bis_skin_checked="1"><label>Giant Hero Name / Title</label><input type="text" id="in-giant-text"></div>
+      </div>
+
+      <div class="grid-2" bis_skin_checked="1">
+        <div class="field" bis_skin_checked="1"><label>Top-Right CTA Button</label><input type="text" id="in-nav-cta"></div>
+        <div class="field" bis_skin_checked="1"><label>Role Badges (Comma Separated)</label><input type="text" id="in-roles"></div>
+      </div>
+
+      <div class="field" bis_skin_checked="1"><label>Top-Right Hero Note</label><textarea id="in-hero-note"></textarea></div>
+      <div class="field" bis_skin_checked="1"><label>Main Bio / Statement</label><textarea id="in-statement"></textarea></div>
+
+      <div class="section-sep" bis_skin_checked="1">
+        <span>Metrics</span>
+        <button type="button" class="mini-add" onclick="addMetricRow()">+ Add Metric</button>
+      </div>
+      <div id="dyn-stats" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="Node + JS"></div>
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Core Stack"></div>
+        </div>
+      </div><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="Electron"></div>
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Desktop Apps"></div>
+        </div>
+      </div><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="Prisma"></div>
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Data Layer"></div>
+        </div>
+      </div><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="100%"></div>
+          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Hands-On Execution"></div>
+        </div>
+      </div></div>
+
+      <div class="section-sep" bis_skin_checked="1">
+        <span>Highlights / Cards</span>
+        <button type="button" class="mini-add" onclick="addCardRow()">+ Add Card</button>
+      </div>
+      <div class="field" bis_skin_checked="1"><label>Section Heading</label><input type="text" id="in-pain-title"></div>
+      <div class="field" bis_skin_checked="1"><label>Section Subtext</label><textarea id="in-pain-sub"></textarea></div>
+      <div id="dyn-cards" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Badge / #</label><input type="text" class="c-icon" value="01"></div>
+          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="c-title" value="Desktop POS &amp; Inventory"></div>
+        </div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="c-desc" value="Real-time stock tracking and fast order workflows built for reliability."></div>
+      </div><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Badge / #</label><input type="text" class="c-icon" value="02"></div>
+          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="c-title" value="Multi-Vendor Marketplace"></div>
+        </div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="c-desc" value="Niche storefronts, merchant profiles, stories, subscriptions, and chat."></div>
+      </div><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Badge / #</label><input type="text" class="c-icon" value="03"></div>
+          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="c-title" value="Lean Cross-Platform UI"></div>
+        </div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="c-desc" value="Responsive layouts styled with Tailwind CSS and sharp system typography."></div>
+      </div></div>
+
+      <!-- GitHub-Style Project & Document Attachment Builder -->
+      <div class="section-sep" bis_skin_checked="1"><span>Projects &amp; Documents (GitHub Style)</span></div>
+      <div class="field" bis_skin_checked="1"><label>Section Heading</label><input type="text" id="in-repos-heading"></div>
+      <div class="field" bis_skin_checked="1"><label>Section Subtext</label><input type="text" id="in-repos-sub"></div>
+
+      <div class="dyn-row" bis_skin_checked="1">
+        <div class="grid-2" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Project / Doc Title</label><input type="text" id="repo-title" placeholder="e.g., Verae POS Architecture"></div>
+          <div class="field" bis_skin_checked="1"><label>Category Tag</label><input type="text" id="repo-tag" placeholder="e.g., Desktop / Docs"></div>
+        </div>
+        <div class="field" bis_skin_checked="1"><label>Optional GitHub / External URL</label><input type="url" id="repo-url" placeholder="https://github.com/..."></div>
+        <div class="field" bis_skin_checked="1"><label>README / Summary Notes</label><textarea id="repo-notes" placeholder="Describe this project or document..."></textarea></div>
+        <div class="field" bis_skin_checked="1">
+          <label>Attach Files &amp; Documents (Multiple Allowed)</label>
+          <input type="file" id="repo-files" multiple="">
+        </div>
+        <div class="repo-add-row" bis_skin_checked="1">
+          <button type="button" class="btn-ghost" onclick="addRepoItem()">+ Attach Project &amp; Files</button>
+          <button type="button" class="repo-plus-btn" onclick="addRepoItem()" title="Add another project">+</button>
+        </div>
+      </div>
+      <div id="dyn-repos-list" bis_skin_checked="1"></div>
+
+      <div class="section-sep" bis_skin_checked="1">
+        <span>Framework / Method Items</span>
+        <button type="button" class="mini-add" onclick="addMediaRow()">+ Add Item</button>
+      </div>
+      <div class="grid-2" bis_skin_checked="1">
+        <div class="field" bis_skin_checked="1"><label>Framework Pill</label><input type="text" id="in-method-pill"></div>
+        <div class="field" bis_skin_checked="1"><label>Framework Heading</label><input type="text" id="in-method-title"></div>
+      </div>
+      <div id="dyn-media" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Image URL / Path</label><input type="text" class="md-img" value="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=800&amp;q=80"></div>
+          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="md-title" value="Rapid Prototyping &amp; Iteration"></div>
+        </div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="md-desc" value="Test core flows early and refine interfaces with real usage."></div>
+      </div><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Image URL / Path</label><input type="text" class="md-img" value="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=800&amp;q=80"></div>
+          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="md-title" value="Production Polish &amp; Export"></div>
+        </div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="md-desc" value="Keep code portable, readable, and easy to update anytime."></div>
+      </div></div>
+
+      <!-- CV / Resume Builder -->
+      <div class="section-sep" bis_skin_checked="1"><span>CV / Resume Details</span></div>
+      <div class="field" bis_skin_checked="1"><label>CV Section Heading</label><input type="text" id="in-cv-heading"></div>
+      <div class="field" bis_skin_checked="1"><label>CV Headline / Summary</label><textarea id="in-cv-summary" placeholder="Short professional summary shown on the homepage CV section..."></textarea></div>
+      <div class="field" bis_skin_checked="1"><label>Skills (Comma Separated)</label><input type="text" id="in-cv-skills" placeholder="e.g., JavaScript, Node.js, Electron, Prisma"></div>
+
+      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;" bis_skin_checked="1">
+        <span>CV Experience</span>
+        <button type="button" class="mini-add" onclick="addCvExperienceRow()">+ Add Experience</button>
+      </div>
+      <div id="dyn-cv-experience" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Role / Title</label><input type="text" class="cv-ex-role" value="Full-Stack &amp; Desktop Application Builder"></div>
+          <div class="field" bis_skin_checked="1"><label>Organization / Company</label><input type="text" class="cv-ex-org" value="Independent / Studio // 01"></div>
+        </div>
+        <div class="field" bis_skin_checked="1"><label>Period</label><input type="text" class="cv-ex-period" value="2024 - Present" placeholder="e.g., 2024 - Present"></div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Details</label><input type="text" class="cv-ex-desc" value="Built desktop POS inventory systems, marketplace workflows, and custom web integrations."></div>
+      </div></div>
+
+      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;" bis_skin_checked="1">
+        <span>CV Education</span>
+        <button type="button" class="mini-add" onclick="addCvEducationRow()">+ Add Education</button>
+      </div>
+      <div id="dyn-cv-education" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
+          <div class="field" bis_skin_checked="1"><label>Degree / Program</label><input type="text" class="cv-ed-degree" value="Self-Directed Systems &amp; Software Engineering"></div>
+          <div class="field" bis_skin_checked="1"><label>Institution / School</label><input type="text" class="cv-ed-inst" value="Applied Builds &amp; Documentation"></div>
+        </div>
+        <div class="field" bis_skin_checked="1"><label>Period</label><input type="text" class="cv-ed-period" value="Ongoing" placeholder="e.g., 2020 - 2023"></div>
+        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Notes</label><input type="text" class="cv-ed-desc" value="Hands-on architecture across web frontends, backend APIs, and relational databases."></div>
+      </div></div>
+
+      <div class="section-sep" bis_skin_checked="1"><span>Footer &amp; Contact</span></div>
+      <div class="grid-2" bis_skin_checked="1">
+        <div class="field" bis_skin_checked="1"><label>Footer CTA Text</label><input type="text" id="in-footer-cta"></div>
+        <div class="field" bis_skin_checked="1"><label>Contact Email</label><input type="text" id="in-footer-email"></div>
+      </div>
+      <div class="field" bis_skin_checked="1"><label>Footer Copyright</label><input type="text" id="in-footer-copy"></div>
+
+      <div class="section-sep" bis_skin_checked="1"><span>Set New 16-Digit Passcode</span></div>
+      <div class="field" bis_skin_checked="1">
+        <label>Enter a new 16-digit passcode to save it immediately in this browser</label>
+        <div style="display:flex; gap:0.5rem;" bis_skin_checked="1">
+          <input type="text" id="new-pin-input" inputmode="numeric" maxlength="16" placeholder="16 digits...">
+          <button type="button" class="btn-ghost" onclick="saveNew16DigitPin()">Update PIN</button>
+        </div>
+      </div>
+
+      <div class="dash-actions" bis_skin_checked="1">
+        <button type="button" class="btn-save" onclick="applyDashboard()">Apply &amp; Preview</button>
+        <button type="button" class="btn-copy" onclick="copyUpdatedHTML()">Copy Updated index.html</button>
+      </div>
+      <div id="dash-status" bis_skin_checked="1"></div>
+    </div>
+  </div>
+
+  <script>
+    const DEFAULT_16_PIN = "1948273650192837";
+    const PIN_STORAGE_KEY = "master_16_pin_code";
+
+    function getActive16Pin() {
+      try {
+        const custom = localStorage.getItem(PIN_STORAGE_KEY);
+        if (custom && /^\d{16}$/.test(custom)) return custom;
+      } catch (e) {}
+      return DEFAULT_16_PIN;
+    }
+
+    const PRESETS = {
+      coach: {
+        brand: "MindEdge",
+        giantText: "DAVID MILLER",
+        navCta: "Book Free Call",
+        roles: ["Mindset Mentor", "Confidence Coach", "Growth Partner"],
+        portrait: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+        heroNote: "Helping high-performers break through hesitation, build clarity, and ship bold work.",
+        statement: "As a certified mindset and performance coach, I've helped 150+ professionals overcome self-sabotage, reclaim their confidence, and create lasting habits for high performance.",
+        stats: [
+          { num: "500+", lbl: "Happy Clients" },
+          { num: "10+", lbl: "Countries Coached" },
+          { num: "1000+", lbl: "Hours of 1:1 Coaching" },
+          { num: "15+", lbl: "Years of Experience" }
+        ],
+        painTitle: "Feeling Stuck, But Know You're Meant for More?",
+        painSub: "You've achieved a lot, yet something still feels missing. If you're caught in overthinking, second-guessing, or stalled momentum, a structured shift changes everything.",
+        cards: [
+          { icon: "01", title: "Stuck in Overthinking & Self-Doubt", desc: "Turning every decision into a loop instead of executing with calm conviction." },
+          { icon: "02", title: "Procrastinating on Big Goals", desc: "Delaying high-leverage work while staying busy with low-impact tasks." },
+          { icon: "03", title: "Burnout & Inconsistent Focus", desc: "Sprinting in bursts and losing rhythm when energy and clarity dip." }
+        ],
+        reposHeading: "Projects & Documents",
+        reposSub: "Attached repositories, specifications, notes, and downloadable files.",
+        repos: [],
+        methodPill: "The Clarity Shift Framework",
+        methodTitle: "A Practical System That Turns Intent Into Daily Execution",
+        media: [
+          { img: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80", title: "Focused Strategy & Audits", desc: "Pinpoint bottlenecks fast and build a clear weekly execution roadmap." },
+          { img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80", title: "Consistent Accountability", desc: "Lock in repeatable routines so progress compounds every single week." }
+        ],
+        cv: {
+          heading: "Curriculum Vitae",
+          summary: "Certified mindset and performance coach focused on executive clarity, habit architecture, and high-trust client transformations.",
+          skills: ["1:1 Coaching", "Habit Architecture", "Leadership Clarity", "Public Speaking"],
+          experience: [
+            {
+              role: "Lead Performance Coach",
+              org: "MindEdge Advisory",
+              period: "2020 - Present",
+              desc: "Guided founders and senior professionals through structured execution routines and decision clarity."
+            }
+          ],
+          education: [
+            {
+              degree: "Certified Performance & Mindset Practitioner",
+              institution: "International Coaching Institute",
+              period: "2018",
+              desc: "Behavioral change frameworks and structured goal-setting systems."
+            }
+          ]
+        },
+        footerCta: "Contact Me · Let's Build",
+        footerEmail: "hello@example.com",
+        footerCopy: "© 2026 MindEdge. All rights reserved."
+      },
+      builder: {
+        brand: "STUDIO // 01",
+        giantText: "MELVIN",
+        navCta: "Start a Project",
+        roles: ["Full-Stack Engineer", "Desktop Systems", "Product Builder"],
+        portrait: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+        heroNote: "Shipping fast web marketplaces, desktop tools, and resilient databases from first principles.",
+        statement: "I build practical software products—from multi-vendor marketplaces and real-time POS systems to fast cross-platform interfaces.",
+        stats: [
+          { num: "Node + JS", lbl: "Core Stack" },
+          { num: "Electron", lbl: "Desktop Apps" },
+          { num: "Prisma", lbl: "Data Layer" },
+          { num: "100%", lbl: "Hands-On Execution" }
+        ],
+        painTitle: "What I Build & Solve",
+        painSub: "Clean architecture, fast feedback loops, and software designed for real everyday operations.",
+        cards: [
+          { icon: "01", title: "Desktop POS & Inventory", desc: "Real-time stock tracking and fast order workflows built for reliability." },
+          { icon: "02", title: "Multi-Vendor Marketplace", desc: "Niche storefronts, merchant profiles, stories, subscriptions, and chat." },
+          { icon: "03", title: "Lean Cross-Platform UI", desc: "Responsive layouts styled with Tailwind CSS and sharp system typography." }
+        ],
+        reposHeading: "Projects & Documents",
+        reposSub: "Attached project files, technical notes, specs, and repository links.",
+        repos: [],
+        methodPill: "Execution Workflow",
+        methodTitle: "From Idea to Working Build Without Bloat",
+        media: [
+          { img: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80", title: "Rapid Prototyping & Iteration", desc: "Test core flows early and refine interfaces with real usage." },
+          { img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80", title: "Production Polish & Export", desc: "Keep code portable, readable, and easy to update anytime." }
+        ],
+        cv: {
+          heading: "Curriculum Vitae",
+          summary: "Full-stack web and desktop developer building point-of-sale tools, multi-vendor marketplaces, and data-backed applications.",
+          skills: ["JavaScript", "Node.js", "Electron", "Tailwind CSS", "Prisma", "SQL"],
+          experience: [
+            {
+              role: "Full-Stack & Desktop Application Builder",
+              org: "Independent / Studio // 01",
+              period: "2024 - Present",
+              desc: "Built desktop POS inventory systems, marketplace workflows, and custom web integrations."
+            }
+          ],
+          education: [
+            {
+              degree: "Self-Directed Systems & Software Engineering",
+              institution: "Applied Builds & Documentation",
+              period: "Ongoing",
+              desc: "Hands-on architecture across web frontends, backend APIs, and relational databases."
+            }
+          ]
+        },
+        footerCta: "Let's Build Something Solid",
+        footerEmail: "hello@example.com",
+        footerCopy: "© 2026 Melvin. Built from first principles."
+      },
+      blank: {
+        brand: "",
+        giantText: "",
+        navCta: "Contact",
+        roles: [],
+        portrait: "",
+        heroNote: "",
+        statement: "",
+        stats: [],
+        painTitle: "",
+        painSub: "",
+        cards: [],
+        reposHeading: "Projects & Documents",
+        reposSub: "",
+        repos: [],
+        methodPill: "",
+        methodTitle: "",
+        media: [],
+        cv: {
+          heading: "Curriculum Vitae",
+          summary: "",
+          skills: [],
+          experience: [],
+          education: []
+        },
+        footerCta: "Get In Touch",
+        footerEmail: "",
+        footerCopy: ""
+      }
+    };
+
+    let currentState = JSON.parse(JSON.stringify(PRESETS.coach));
+    let draftRepos = [];
+    let pendingPortraitDataUrl = null;
+    let isUnlocked = false;
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeAttr(str) {
+      return String(str || "").replace(/"/g, "&quot;");
+    }
+
+    function isTextLikeFile(mime, name) {
+      const lower = (name || "").toLowerCase();
+      return (
+        (mime && (mime.startsWith("text/") || mime.includes("json") || mime.includes("xml") || mime.includes("javascript"))) ||
+        /\.(md|txt|json|csv|js|ts|html|css|py|sh|yaml|yml|log|sql|prisma)$/i.test(lower)
+      );
+    }
+
+    function previewAttachment(repoIdx, fileIdx) {
+      const repo = (currentState.repos || [])[repoIdx];
+      const att = repo && repo.files && repo.files[fileIdx];
+      if (!att) return;
+
+      document.getElementById("viewer-title").innerText = att.name + " (" + att.sizeKB + " KB)";
+      const contentBox = document.getElementById("viewer-content");
+
+      if (att.type && att.type.startsWith("image/")) {
+        contentBox.innerHTML = `<img src="${escapeAttr(att.dataUrl)}" alt="${escapeAttr(att.name)}" style="max-width:100%; border-radius:6px;" />`;
+      } else if (isTextLikeFile(att.type, att.name)) {
+        try {
+          const base64Part = (att.dataUrl || "").split(",")[1] || "";
+          const decoded = decodeURIComponent(escape(atob(base64Part)));
+          contentBox.textContent = decoded;
+        } catch (err) {
+          contentBox.textContent = "Unable to decode text preview.";
+        }
+      } else {
+        contentBox.innerHTML = `Binary/document file (${escapeHtml(att.type || "file")}). Use the Download button to save it to your device.`;
+      }
+
+      document.getElementById("file-viewer-modal").classList.add("open");
+    }
+
+    function closeFileViewer() {
+      document.getElementById("file-viewer-modal").classList.remove("open");
+    }
+
+    function renderReposSection(repos) {
+      const container = document.getElementById("v-repos");
+      const list = Array.isArray(repos) ? repos : [];
+
+      if (!list.length) {
+        container.innerHTML = `<div class="empty-repos">No projects or documents attached yet. Double-tap the top-left brand and enter your 16-digit passcode to attach files and repositories.</div>`;
+        return;
+      }
+
+      container.innerHTML = `<div class="repo-grid">${list
+        .map((repo, rIdx) => {
+          const filesHtml = (repo.files || [])
+            .map(
+              (f, fIdx) => `
+              <li class="repo-file-row">
+                <span class="repo-file-name" title="${escapeAttr(f.name)}">${escapeHtml(f.name)}</span>
+                <span class="repo-file-meta">${escapeHtml(f.sizeKB)} KB</span>
+                <div class="repo-file-actions">
+                  <button type="button" class="mini-btn" onclick="previewAttachment(${rIdx}, ${fIdx})">View</button>
+                  <a class="mini-link" href="${escapeAttr(f.dataUrl)}" download="${escapeAttr(f.name)}">Save</a>
+                </div>
+              </li>`
+            )
+            .join("");
+
+          return `
+            <article class="repo-card">
+              <div>
+                <div class="repo-top">
+                  <h3 class="repo-title">${escapeHtml(repo.title)}</h3>
+                  ${repo.tag ? `<span class="repo-tag">${escapeHtml(repo.tag)}</span>` : ""}
+                </div>
+                ${repo.notes ? `<p class="repo-notes" style="margin-top:0.45rem;">${escapeHtml(repo.notes)}</p>` : ""}
+              </div>
+              ${filesHtml ? `<ul class="repo-files">${filesHtml}</ul>` : ""}
+              ${repo.url ? `<a class="repo-footer-link" href="${escapeAttr(repo.url)}" target="_blank" rel="noopener">Open Repository / Link &rarr;</a>` : ""}
+            </article>
+          `;
+        })
+        .join("")}</div>`;
+    }
+
+    function renderCvSection(cvObj) {
+      const cv = cvObj || { heading: "Curriculum Vitae", summary: "", skills: [], experience: [], education: [] };
+      document.getElementById("v-cv-heading").innerText = cv.heading || "Curriculum Vitae";
+      document.getElementById("v-cv-summary").innerText = cv.summary || "";
+
+      const container = document.getElementById("v-cv-content");
+      const expList = Array.isArray(cv.experience) ? cv.experience.filter(e => e.role || e.org || e.desc || e.period) : [];
+      const eduList = Array.isArray(cv.education) ? cv.education.filter(e => e.degree || e.institution || e.desc || e.period) : [];
+      const skillsList = Array.isArray(cv.skills) ? cv.skills.filter(s => s && s.trim()) : [];
+
+      if (!cv.summary && !expList.length && !eduList.length && !skillsList.length) {
+        container.innerHTML = `<div class="empty-repos">No CV details added yet. Double-tap the top-left brand and enter your 16-digit passcode to add your CV details.</div>`;
+        return;
+      }
+
+      const expHtml = expList.length
+        ? expList
+            .map(
+              item => `
+              <div class="cv-item">
+                <div class="cv-item-top">
+                  <span class="cv-role">${escapeHtml(item.role)}</span>
+                  ${item.period ? `<span class="cv-period">${escapeHtml(item.period)}</span>` : ""}
+                </div>
+                ${item.org ? `<div class="cv-org">${escapeHtml(item.org)}</div>` : ""}
+                ${item.desc ? `<p class="cv-desc">${escapeHtml(item.desc)}</p>` : ""}
+              </div>`
+            )
+            .join("")
+        : `<p class="repo-notes">No work experience listed.</p>`;
+
+      const eduHtml = eduList.length
+        ? eduList
+            .map(
+              item => `
+              <div class="cv-item">
+                <div class="cv-item-top">
+                  <span class="cv-role">${escapeHtml(item.degree)}</span>
+                  ${item.period ? `<span class="cv-period">${escapeHtml(item.period)}</span>` : ""}
+                </div>
+                ${item.institution ? `<div class="cv-org">${escapeHtml(item.institution)}</div>` : ""}
+                ${item.desc ? `<p class="cv-desc">${escapeHtml(item.desc)}</p>` : ""}
+              </div>`
+            )
+            .join("")
+        : `<p class="repo-notes">No education listed.</p>`;
+
+      const skillsHtml = skillsList.length
+        ? `<div class="cv-skills">${skillsList.map(sk => `<span class="cv-skill-tag">${escapeHtml(sk.trim())}</span>`).join("")}</div>`
+        : `<p class="repo-notes">No skills listed.</p>`;
+
+      container.innerHTML = `
+        <div class="cv-layout">
+          <div class="cv-panel">
+            <div class="cv-panel-title">Experience</div>
+            ${expHtml}
+          </div>
+          <div style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div class="cv-panel">
+              <div class="cv-panel-title">Education</div>
+              ${eduHtml}
+            </div>
+            <div class="cv-panel">
+              <div class="cv-panel-title">Skills</div>
+              ${skillsHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSite(data) {
+      document.getElementById("v-brand").innerText = data.brand || "";
+      document.getElementById("v-giant-text").innerText = data.giantText || "";
+      document.getElementById("v-nav-cta").innerText = data.navCta || "Contact";
+      document.getElementById("v-hero-note").innerText = data.heroNote || "";
+      document.getElementById("v-statement").innerText = data.statement || "";
+      document.getElementById("v-pain-title").innerText = data.painTitle || "";
+      document.getElementById("v-pain-sub").innerText = data.painSub || "";
+      document.getElementById("v-repos-heading").innerText = data.reposHeading || "Projects & Documents";
+      document.getElementById("v-repos-sub").innerText = data.reposSub || "";
+      document.getElementById("v-method-pill").innerText = data.methodPill || "";
+      document.getElementById("v-method-title").innerText = data.methodTitle || "";
+      document.getElementById("v-footer-cta").innerText = data.footerCta || "";
+      document.getElementById("v-footer-email").innerText = data.footerEmail || "";
+      document.getElementById("v-footer-copy").innerText = data.footerCopy || "";
+      document.getElementById("v-footer-link").setAttribute("href", "mailto:" + (data.footerEmail || "hello@example.com"));
+      document.getElementById("page-title").innerText = "NdewaTech : Melvin Nderitu Maina Portfolio";
+
+      const portraitEl = document.getElementById("v-portrait");
+      if (data.portrait) {
+        portraitEl.setAttribute("src", data.portrait);
+        portraitEl.style.display = "block";
+      } else {
+        portraitEl.style.display = "none";
+      }
+
+      document.getElementById("v-roles").innerHTML = (data.roles || [])
+        .filter(r => r && r.trim())
+        .map(r => `<span class="role-badge">${escapeHtml(r.trim())}</span>`)
+        .join("");
+
+      document.getElementById("v-stats").innerHTML = (data.stats || [])
+        .map(s => `<div><div class="stat-num">${escapeHtml(s.num)}</div><div class="stat-lbl">${escapeHtml(s.lbl)}</div></div>`)
+        .join("");
+
+      document.getElementById("v-cards").innerHTML = (data.cards || [])
+        .map((c, idx) => `
+          <article class="card-light">
+            <div class="card-icon">${escapeHtml(c.icon || String(idx + 1).padStart(2, "0"))}</div>
+            <h3>${escapeHtml(c.title)}</h3>
+            <p>${escapeHtml(c.desc)}</p>
+          </article>
+        `)
+        .join("");
+
+      renderReposSection(data.repos || []);
+
+      document.getElementById("v-media").innerHTML = (data.media || [])
+        .map(m => `
+          <article class="media-card">
+            ${m.img ? `<img src="${escapeAttr(m.img)}" alt="${escapeAttr(m.title)}" />` : ""}
+            <h4>${escapeHtml(m.title)}</h4>
+            <p>${escapeHtml(m.desc)}</p>
+          </article>
+        `)
+        .join("");
+
+      renderCvSection(data.cv);
+    }
+
+    /* Hidden Trigger & 16-Digit Passcode Logic */
+    function requestMasterAccess() {
+      if (isUnlocked) {
+        openDashboard();
+        return;
+      }
+      const pinInput = document.getElementById("pin-16");
+      pinInput.value = "";
+      document.getElementById("pin-counter").innerText = "0 / 16 digits";
+      document.getElementById("auth-error").innerText = "";
+      document.getElementById("auth-modal").classList.add("open");
+      setTimeout(() => pinInput.focus(), 50);
+    }
+
+    function closeAuthModal() {
+      document.getElementById("auth-modal").classList.remove("open");
+    }
+
+    function updatePinCounter() {
+      const input = document.getElementById("pin-16");
+      input.value = input.value.replace(/\D/g, "").slice(0, 16);
+      document.getElementById("pin-counter").innerText = input.value.length + " / 16 digits";
+    }
+
+    function verify16DigitPin() {
+      const code = document.getElementById("pin-16").value.replace(/\D/g, "");
+      if (code.length !== 16) {
+        document.getElementById("auth-error").innerText = "Passcode must be exactly 16 digits.";
+        return;
+      }
+      if (code === getActive16Pin()) {
+        isUnlocked = true;
+        closeAuthModal();
+        openDashboard();
+      } else {
+        document.getElementById("auth-error").innerText = "Invalid 16-digit passcode.";
+        document.getElementById("pin-16").value = "";
+        document.getElementById("pin-counter").innerText = "0 / 16 digits";
+      }
+    }
+
+    function saveNew16DigitPin() {
+      const input = document.getElementById("new-pin-input");
+      const clean = input.value.replace(/\D/g, "");
+      if (clean.length !== 16) {
+        document.getElementById("dash-status").innerText = "New passcode must be exactly 16 digits.";
+        return;
+      }
+      try {
+        localStorage.setItem(PIN_STORAGE_KEY, clean);
+      } catch (e) {}
+      input.value = "";
+      document.getElementById("dash-status").innerText = "Updated 16-digit passcode saved for this browser.";
+    }
+
+    /* Dashboard Populate & Dynamic Rows */
+    function populateDashboard(data) {
+      pendingPortraitDataUrl = null;
+      draftRepos = JSON.parse(JSON.stringify(data.repos || []));
+
+      document.getElementById("in-brand").value = data.brand || "";
+      document.getElementById("in-giant-text").value = data.giantText || "";
+      document.getElementById("in-nav-cta").value = data.navCta || "";
+      document.getElementById("in-roles").value = (data.roles || []).join(", ");
+      document.getElementById("in-portrait-url").value = data.portrait || "";
+      document.getElementById("in-hero-note").value = data.heroNote || "";
+      document.getElementById("in-statement").value = data.statement || "";
+      document.getElementById("in-pain-title").value = data.painTitle || "";
+      document.getElementById("in-pain-sub").value = data.painSub || "";
+      document.getElementById("in-repos-heading").value = data.reposHeading || "Projects & Documents";
+      document.getElementById("in-repos-sub").value = data.reposSub || "";
+      document.getElementById("in-method-pill").value = data.methodPill || "";
+      document.getElementById("in-method-title").value = data.methodTitle || "";
+      document.getElementById("in-footer-cta").value = data.footerCta || "";
+      document.getElementById("in-footer-email").value = data.footerEmail || "";
+      document.getElementById("in-footer-copy").value = data.footerCopy || "";
+
+      const cv = data.cv || {};
+      document.getElementById("in-cv-heading").value = cv.heading || "Curriculum Vitae";
+      document.getElementById("in-cv-summary").value = cv.summary || "";
+      document.getElementById("in-cv-skills").value = (cv.skills || []).join(", ");
+
+      const expWrap = document.getElementById("dyn-cv-experience");
+      expWrap.innerHTML = "";
+      (cv.experience || []).forEach(ex => addCvExperienceRow(ex.role, ex.org, ex.period, ex.desc));
+
+      const eduWrap = document.getElementById("dyn-cv-education");
+      eduWrap.innerHTML = "";
+      (cv.education || []).forEach(ed => addCvEducationRow(ed.degree, ed.institution, ed.period, ed.desc));
+
+      const statsWrap = document.getElementById("dyn-stats");
+      statsWrap.innerHTML = "";
+      (data.stats || []).forEach(s => addMetricRow(s.num, s.lbl));
+
+      const cardsWrap = document.getElementById("dyn-cards");
+      cardsWrap.innerHTML = "";
+      (data.cards || []).forEach(c => addCardRow(c.icon, c.title, c.desc));
+
+      renderDraftReposList();
+
+      const mediaWrap = document.getElementById("dyn-media");
+      mediaWrap.innerHTML = "";
+      (data.media || []).forEach(m => addMediaRow(m.img, m.title, m.desc));
+
+      document.getElementById("dash-status").innerText = "";
+    }
+
+    function readFilesAsAttachments(fileList) {
+      const files = Array.from(fileList || []);
+      return Promise.all(
+        files.map(
+          file =>
+            new Promise((resolve, reject) => {
+              const reader = new FileReader();
+              reader.onload = () =>
+                resolve({
+                  name: file.name,
+                  type: file.type || "file",
+                  sizeKB: (file.size / 1024).toFixed(1),
+                  dataUrl: reader.result
+                });
+              reader.onerror = reject;
+              reader.readAsDataURL(file);
+            })
+        )
+      );
+    }
+
+    async function addRepoItem() {
+      const title = document.getElementById("repo-title").value.trim();
+      const tag = document.getElementById("repo-tag").value.trim();
+      const url = document.getElementById("repo-url").value.trim();
+      const notes = document.getElementById("repo-notes").value.trim();
+      const filesInput = document.getElementById("repo-files");
+
+      if (!title && (!filesInput.files || !filesInput.files.length)) {
+        document.getElementById("dash-status").innerText = "Add a project/document title or choose at least one file.";
+        return;
+      }
+
+      const files = await readFilesAsAttachments(filesInput.files);
+      draftRepos.unshift({
+        title: title || "Untitled Attachment",
+        tag,
+        url,
+        notes,
+        files
+      });
+
+      document.getElementById("repo-title").value = "";
+      document.getElementById("repo-tag").value = "";
+      document.getElementById("repo-url").value = "";
+      document.getElementById("repo-notes").value = "";
+      filesInput.value = "";
+      renderDraftReposList();
+      document.getElementById("dash-status").innerText = "Added project/document to draft.";
+    }
+
+    function removeDraftRepo(idx) {
+      draftRepos.splice(idx, 1);
+      renderDraftReposList();
+    }
+
+    function renderDraftReposList() {
+      const wrap = document.getElementById("dyn-repos-list");
+      if (!draftRepos.length) {
+        wrap.innerHTML = "";
+        return;
+      }
+      wrap.innerHTML = draftRepos
+        .map(
+          (r, i) => `
+          <div class="dyn-row">
+            <button type="button" class="dyn-remove" onclick="removeDraftRepo(${i})">Remove</button>
+            <strong style="font-size:0.88rem;">${escapeHtml(r.title)}</strong>
+            ${r.tag ? `<span style="font-size:0.74rem; color:#0f766e; margin-left:0.4rem;">[${escapeHtml(r.tag)}]</span>` : ""}
+            <div style="font-size:0.78rem; color:#4b5563; margin-top:0.2rem;">
+              ${(r.files || []).length} file(s) attached${r.url ? " · Link included" : ""}
+            </div>
+          </div>`
+        )
+        .join("");
+    }
+
+    function addCvExperienceRow(role = "", org = "", period = "", desc = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field"><label>Role / Title</label><input type="text" class="cv-ex-role" value="${escapeAttr(role)}" /></div>
+          <div class="field"><label>Organization / Company</label><input type="text" class="cv-ex-org" value="${escapeAttr(org)}" /></div>
+        </div>
+        <div class="field"><label>Period</label><input type="text" class="cv-ex-period" value="${escapeAttr(period)}" placeholder="e.g., 2024 - Present" /></div>
+        <div class="field" style="margin-bottom:0;"><label>Details</label><input type="text" class="cv-ex-desc" value="${escapeAttr(desc)}" /></div>
+      `;
+      document.getElementById("dyn-cv-experience").appendChild(div);
+    }
+
+    function addCvEducationRow(degree = "", institution = "", period = "", desc = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field"><label>Degree / Program</label><input type="text" class="cv-ed-degree" value="${escapeAttr(degree)}" /></div>
+          <div class="field"><label>Institution / School</label><input type="text" class="cv-ed-inst" value="${escapeAttr(institution)}" /></div>
+        </div>
+        <div class="field"><label>Period</label><input type="text" class="cv-ed-period" value="${escapeAttr(period)}" placeholder="e.g., 2020 - 2023" /></div>
+        <div class="field" style="margin-bottom:0;"><label>Notes</label><input type="text" class="cv-ed-desc" value="${escapeAttr(desc)}" /></div>
+      `;
+      document.getElementById("dyn-cv-education").appendChild(div);
+    }
+
+    function addMetricRow(num = "", lbl = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field" style="margin-bottom:0;"><label>Value</label><input type="text" class="m-num" value="${escapeAttr(num)}" /></div>
+          <div class="field" style="margin-bottom:0;"><label>Label</label><input type="text" class="m-lbl" value="${escapeAttr(lbl)}" /></div>
+        </div>
+      `;
+      document.getElementById("dyn-stats").appendChild(div);
+    }
+
+    function addCardRow(icon = "", title = "", desc = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field"><label>Badge / #</label><input type="text" class="c-icon" value="${escapeAttr(icon)}" /></div>
+          <div class="field"><label>Title</label><input type="text" class="c-title" value="${escapeAttr(title)}" /></div>
+        </div>
+        <div class="field" style="margin-bottom:0;"><label>Description</label><input type="text" class="c-desc" value="${escapeAttr(desc)}" /></div>
+      `;
+      document.getElementById("dyn-cards").appendChild(div);
+    }
+
+    function addMediaRow(img = "", title = "", desc = "") {
+      const div = document.createElement("div");
+      div.className = "dyn-row";
+      div.innerHTML = `
+        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
+        <div class="grid-2" style="margin-top:0.35rem;">
+          <div class="field"><label>Image URL / Path</label><input type="text" class="md-img" value="${escapeAttr(img)}" /></div>
+          <div class="field"><label>Title</label><input type="text" class="md-title" value="${escapeAttr(title)}" /></div>
+        </div>
+        <div class="field" style="margin-bottom:0;"><label>Description</label><input type="text" class="md-desc" value="${escapeAttr(desc)}" /></div>
+      `;
+      document.getElementById("dyn-media").appendChild(div);
+    }
+
+    function collectFromDashboard() {
+      const urlVal = document.getElementById("in-portrait-url").value.trim();
+      const portraitSrc = pendingPortraitDataUrl || (urlVal.startsWith("(File:") ? currentState.portrait : urlVal);
+
+      return {
+        brand: document.getElementById("in-brand").value,
+        giantText: document.getElementById("in-giant-text").value,
+        navCta: document.getElementById("in-nav-cta").value,
+        roles: document.getElementById("in-roles").value.split(",").map(s => s.trim()).filter(Boolean),
+        portrait: portraitSrc,
+        heroNote: document.getElementById("in-hero-note").value,
+        statement: document.getElementById("in-statement").value,
+        stats: Array.from(document.querySelectorAll("#dyn-stats .dyn-row")).map(r => ({
+          num: r.querySelector(".m-num").value,
+          lbl: r.querySelector(".m-lbl").value
+        })),
+        painTitle: document.getElementById("in-pain-title").value,
+        painSub: document.getElementById("in-pain-sub").value,
+        cards: Array.from(document.querySelectorAll("#dyn-cards .dyn-row")).map(r => ({
+          icon: r.querySelector(".c-icon").value,
+          title: r.querySelector(".c-title").value,
+          desc: r.querySelector(".c-desc").value
+        })),
+        reposHeading: document.getElementById("in-repos-heading").value,
+        reposSub: document.getElementById("in-repos-sub").value,
+        repos: JSON.parse(JSON.stringify(draftRepos)),
+        methodPill: document.getElementById("in-method-pill").value,
+        methodTitle: document.getElementById("in-method-title").value,
+        media: Array.from(document.querySelectorAll("#dyn-media .dyn-row")).map(r => ({
+          img: r.querySelector(".md-img").value,
+          title: r.querySelector(".md-title").value,
+          desc: r.querySelector(".md-desc").value
+        })),
+        cv: {
+          heading: document.getElementById("in-cv-heading").value,
+          summary: document.getElementById("in-cv-summary").value,
+          skills: document.getElementById("in-cv-skills").value.split(",").map(s => s.trim()).filter(Boolean),
+          experience: Array.from(document.querySelectorAll("#dyn-cv-experience .dyn-row")).map(r => ({
+            role: r.querySelector(".cv-ex-role").value,
+            org: r.querySelector(".cv-ex-org").value,
+            period: r.querySelector(".cv-ex-period").value,
+            desc: r.querySelector(".cv-ex-desc").value
+          })),
+          education: Array.from(document.querySelectorAll("#dyn-cv-education .dyn-row")).map(r => ({
+            degree: r.querySelector(".cv-ed-degree").value,
+            institution: r.querySelector(".cv-ed-inst").value,
+            period: r.querySelector(".cv-ed-period").value,
+            desc: r.querySelector(".cv-ed-desc").value
+          }))
+        },
+        footerCta: document.getElementById("in-footer-cta").value,
+        footerEmail: document.getElementById("in-footer-email").value,
+        footerCopy: document.getElementById("in-footer-copy").value
+      };
+    }
+
+    function openDashboard() {
+      if (!isUnlocked) {
+        requestMasterAccess();
+        return;
+      }
+      populateDashboard(currentState);
+      document.getElementById("dashboard-modal").classList.add("open");
+    }
+
+    function lockAndCloseDashboard() {
+      isUnlocked = false;
+      document.getElementById("dashboard-modal").classList.remove("open");
+    }
+
+    function loadPreset(key) {
+      if (!PRESETS[key]) return;
+      populateDashboard(JSON.parse(JSON.stringify(PRESETS[key])));
+      document.getElementById("dash-status").innerText = "Loaded '" + key + "' preset. Click Apply & Preview.";
+    }
+
+    function handlePhotoFile(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        pendingPortraitDataUrl = e.target.result;
+        document.getElementById("in-portrait-url").value = "(File: " + file.name + ")";
+        document.getElementById("dash-status").innerText = "Photo ready. Tap Apply & Preview.";
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function saveStateSafely(stateObj) {
+      try {
+        localStorage.setItem("lockedPortfolioState", JSON.stringify(stateObj));
+        return true;
+      } catch (e) {
+        document.getElementById("dash-status").innerText = "Browser storage limit reached—try smaller files or fewer attachments.";
+        return false;
+      }
+    }
+
+    function applyDashboard() {
+      const nextState = collectFromDashboard();
+      if (!saveStateSafely(nextState)) return;
+      currentState = nextState;
+      renderSite(currentState);
+      document.getElementById("dashboard-modal").classList.remove("open");
+      isUnlocked = false;
+    }
+
+    function copyUpdatedHTML() {
+      const nextState = collectFromDashboard();
+      if (!saveStateSafely(nextState)) return;
+      currentState = nextState;
+      renderSite(currentState);
+
+      const clone = document.documentElement.cloneNode(true);
+      clone.querySelector("#dashboard-modal").classList.remove("open");
+      clone.querySelector("#auth-modal").classList.remove("open");
+      clone.querySelector("#file-viewer-modal").classList.remove("open");
+      clone.querySelector("#dash-status").innerText = "";
+      const fullHTML = "<!DOCTYPE html>\n" + clone.outerHTML;
+
+      navigator.clipboard.writeText(fullHTML).then(() => {
+        document.getElementById("dash-status").innerText = "Updated index.html copied! Paste into index.html in Acode and Save.";
+      }).catch(() => {
+        document.getElementById("dash-status").innerText = "Clipboard blocked in preview—open in browser to copy.";
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      try {
+        const saved = localStorage.getItem("lockedPortfolioState");
+        if (saved) currentState = JSON.parse(saved);
+      } catch (e) {}
+      renderSite(currentState);
+
+      document.getElementById("secret-trigger").addEventListener("dblclick", requestMasterAccess);
+      if (window.location.hash === "#edit") requestMasterAccess();
+    });
+  </script>
+
+
+
+</body></html>
