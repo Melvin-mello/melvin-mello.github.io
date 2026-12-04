@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script>
+<html lang="en">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title id="page-title">NdewaTech | MELVIN NDERITU MAINA</title>
   <meta name="google-site-verification" content="8kMCUqnX2bmMYxZUFR8nuWRH59Lh609I1rCk58VED7U">
   <meta name="description" content="Portfolio of Melvin — full-stack web and desktop developer showcasing projects, technical notes, and interactive builds.">
-<meta property="og:title" content="Melvin | Full-Stack Web &amp; Desktop Developer">
-<meta property="og:description" content="Portfolio of Melvin — full-stack web and desktop developer showcasing projects, technical notes, and interactive builds.">
-<meta property="og:type" content="website">
+  <meta property="og:title" content="Melvin | Full-Stack Web &amp; Desktop Developer">
+  <meta property="og:description" content="Portfolio of Melvin — full-stack web and desktop developer showcasing projects, technical notes, and interactive builds.">
+  <meta property="og:type" content="website">
   <style>
     :root {
       --bg-white: #ffffff;
@@ -35,7 +36,6 @@
 
     .container { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
 
-    /* Top Bar */
     .topbar {
       position: sticky;
       top: 0;
@@ -88,7 +88,6 @@
       cursor: pointer;
     }
 
-    /* Hero */
     .hero {
       position: relative;
       background: linear-gradient(135deg, #fde6d8 0%, #f7d9c4 42%, #f4f1ee 100%);
@@ -181,7 +180,6 @@
     .role-badge:nth-child(2) { margin-left: 1.1rem; }
     .role-badge:nth-child(3) { margin-left: 0.4rem; }
 
-    /* Statement & Metrics */
     .statement-section { padding: 3rem 0 2.5rem; border-bottom: 1px solid var(--border); }
 
     .lead-statement {
@@ -207,7 +205,6 @@
     .stat-num { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.03em; color: var(--ink-dark); }
     .stat-lbl { font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.15rem; }
 
-    /* Content Blocks */
     .block-section { padding: 3rem 0; border-bottom: 1px solid var(--border); }
 
     .two-col-header {
@@ -250,7 +247,6 @@
     .card-light h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem; }
     .card-light p { font-size: 0.85rem; color: var(--ink-muted); }
 
-    /* GitHub-Style Projects & Documents Showcase */
     .repo-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -370,7 +366,6 @@
     .media-card h4 { font-size: 0.98rem; margin-bottom: 0.3rem; }
     .media-card p { font-size: 0.83rem; color: var(--ink-muted); }
 
-    /* CV Section */
     .cv-layout {
       display: grid;
       grid-template-columns: 1fr;
@@ -429,7 +424,6 @@
       color: var(--ink-dark);
     }
 
-    /* Footer */
     footer.dark-footer { background: var(--bg-dark); color: var(--ink-light); padding: 3.25rem 0 2rem; margin-top: 2rem; }
     .footer-cta-row {
       display: flex;
@@ -444,7 +438,6 @@
     .footer-btn { background: var(--accent-warm); color: #111111; font-weight: 700; font-size: 0.85rem; padding: 0.7rem 1.25rem; border-radius: 999px; text-decoration: none; }
     .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 1.5rem; font-size: 0.78rem; color: #a1a1aa; }
 
-    /* 16-Digit Passcode Gate Modal */
     #auth-modal {
       display: none;
       position: fixed;
@@ -503,7 +496,6 @@
     .btn-unlock { background: #38bdf8; color: #09090b; }
     .btn-cancel { background: #27272a; color: #f4f4f5; }
 
-    /* File Viewer Modal */
     #file-viewer-modal {
       display: none;
       position: fixed;
@@ -545,7 +537,6 @@
       flex: 1;
     }
 
-    /* Master Dashboard Overlay */
     #dashboard-modal {
       display: none;
       position: fixed;
@@ -677,7 +668,6 @@
 
     #dash-status { margin-top: 0.65rem; font-size: 0.82rem; font-weight: 600; color: #0f766e; }
 
-    /* Plus button for adding projects */
     .repo-add-row { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.6rem; }
     .repo-plus-btn {
       background: #111111;
@@ -691,12 +681,12 @@
       line-height: 1;
     }
   </style>
-<script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="178888fd-effb-45c8-a3c2-108a55a71f8e" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script></head>
-<body __processed_2cae9294-da1a-441c-98a0-95718418b6d6__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjMuMCIsInNjb3JlIjoyMDMwMDB9XQ==" __processed_ed4c6458-9fae-4aaa-83e2-2ea81793aaa0__="true">
+</head>
+<body>
 
   <header class="topbar">
-    <div class="topbar-inner" bis_skin_checked="1">
-      <div class="brand" id="secret-trigger" title="Double-tap to unlock editor" bis_skin_checked="1">
+    <div class="topbar-inner">
+      <div class="brand" id="secret-trigger" title="Double-tap to unlock editor">
         <span class="brand-dot"></span>
         <span id="v-brand">NdewaTech</span>
       </div>
@@ -705,17 +695,17 @@
   </header>
 
   <section class="hero">
-    <div class="container" bis_skin_checked="1">
-      <div class="hero-top-note" bis_skin_checked="1">
-        <div class="hero-side-quote" id="v-hero-note" bis_skin_checked="1">Shipping fast web marketplaces, desktop tools, and resilient databases from first principles.</div>
+    <div class="container">
+      <div class="hero-top-note">
+        <div class="hero-side-quote" id="v-hero-note">Shipping fast web marketplaces, desktop tools, and resilient databases from first principles.</div>
       </div>
 
-      <div class="hero-stage" bis_skin_checked="1">
-        <div class="giant-wordmark" id="v-giant-text" bis_skin_checked="1">MELVIN NDERITU MAINA</div>
+      <div class="hero-stage">
+        <div class="giant-wordmark" id="v-giant-text">MELVIN NDERITU MAINA</div>
 
-        <div class="role-badges" id="v-roles" bis_skin_checked="1"><span class="role-badge">Full-Stack Engineer</span><span class="role-badge">Desktop Systems</span><span class="role-badge">Product Builder</span></div>
+        <div class="role-badges" id="v-roles"><span class="role-badge">Full-Stack Engineer</span><span class="role-badge">Desktop Systems</span><span class="role-badge">Product Builder</span></div>
 
-        <div class="portrait-wrap" bis_skin_checked="1">
+        <div class="portrait-wrap">
           <img id="v-portrait" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Profile Portrait" style="display: none;">
         </div>
       </div>
@@ -723,31 +713,29 @@
   </section>
 
   <section class="statement-section">
-    <div class="container" bis_skin_checked="1">
+    <div class="container">
       <h1 class="lead-statement" id="v-statement">I build practical software products—from multi-vendor marketplaces and real-time POS systems to fast cross-platform interfaces.</h1>
-      <div class="stats-grid" id="v-stats" bis_skin_checked="1"><div><div class="stat-num">Node + JS</div><div class="stat-lbl">Core Stack</div></div><div><div class="stat-num">Electron</div><div class="stat-lbl">Desktop Apps</div></div><div><div class="stat-num">Prisma</div><div class="stat-lbl">Data Layer</div></div><div><div class="stat-num">100%</div><div class="stat-lbl">Hands-On Execution</div></div></div>
+      <div class="stats-grid" id="v-stats"><div><div class="stat-num">Node + JS</div><div class="stat-lbl">Core Stack</div></div><div><div class="stat-num">Electron</div><div class="stat-lbl">Desktop Apps</div></div><div><div class="stat-num">Prisma</div><div class="stat-lbl">Data Layer</div></div><div><div class="stat-num">100%</div><div class="stat-lbl">Hands-On Execution</div></div></div>
     </div>
   </section>
 
   <section class="block-section" id="challenges">
-    <div class="container" bis_skin_checked="1">
-      <div class="two-col-header" bis_skin_checked="1">
+    <div class="container">
+      <div class="two-col-header">
         <h2 class="section-h2" id="v-pain-title">What I Build &amp; Solve</h2>
         <p class="section-sub" id="v-pain-sub">Clean architecture, fast feedback loops, and software designed for real everyday operations.</p>
       </div>
-      <div class="cards-3" id="v-cards" bis_skin_checked="1">
+      <div class="cards-3" id="v-cards">
           <article class="card-light">
             <div class="card-icon">01</div>
             <h3>Desktop POS &amp; Inventory</h3>
             <p>Real-time stock tracking and fast order workflows built for reliability.</p>
           </article>
-        
           <article class="card-light">
             <div class="card-icon">02</div>
             <h3>Multi-Vendor Marketplace</h3>
             <p>Niche storefronts, merchant profiles, stories, subscriptions, and chat.</p>
           </article>
-        
           <article class="card-light">
             <div class="card-icon">03</div>
             <h3>Lean Cross-Platform UI</h3>
@@ -757,30 +745,28 @@
     </div>
   </section>
 
-  <!-- GitHub-Style Projects & Documents Section -->
   <section class="block-section" id="projects-docs">
-    <div class="container" bis_skin_checked="1">
-      <div class="two-col-header" bis_skin_checked="1">
+    <div class="container">
+      <div class="two-col-header">
         <h2 class="section-h2" id="v-repos-heading">Projects &amp; Documents</h2>
         <p class="section-sub" id="v-repos-sub">Attached project files, technical notes, specs, and repository links.</p>
       </div>
-      <div id="v-repos" bis_skin_checked="1"><div class="empty-repos">No projects or documents attached yet. Double-tap the top-left brand and enter your 16-digit passcode to attach files and repositories.</div></div>
+      <div id="v-repos"><div class="empty-repos">No projects or documents attached yet. Double-tap the top-left brand and enter your 16-digit passcode to attach files and repositories.</div></div>
     </div>
   </section>
 
   <section class="block-section" id="method">
-    <div class="container" bis_skin_checked="1">
-      <div class="method-banner" bis_skin_checked="1">
+    <div class="container">
+      <div class="method-banner">
         <span class="method-pill" id="v-method-pill">Execution Workflow</span>
         <h2 class="section-h2" id="v-method-title">From Idea to Working Build Without Bloat</h2>
       </div>
-      <div class="media-grid" id="v-media" bis_skin_checked="1">
+      <div class="media-grid" id="v-media">
           <article class="media-card">
             <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Rapid Prototyping &amp; Iteration">
             <h4>Rapid Prototyping &amp; Iteration</h4>
             <p>Test core flows early and refine interfaces with real usage.</p>
           </article>
-        
           <article class="media-card">
             <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Production Polish &amp; Export">
             <h4>Production Polish &amp; Export</h4>
@@ -790,18 +776,16 @@
     </div>
   </section>
 
-  <!-- CV / Resume Section -->
   <section class="block-section" id="cv-section">
-    <div class="container" bis_skin_checked="1">
-      <div class="two-col-header" bis_skin_checked="1">
+    <div class="container">
+      <div class="two-col-header">
         <h2 class="section-h2" id="v-cv-heading">Curriculum Vitae</h2>
         <p class="section-sub" id="v-cv-summary">Full-stack web and desktop developer building point-of-sale tools, multi-vendor marketplaces, and data-backed applications.</p>
       </div>
-      <div id="v-cv-content" bis_skin_checked="1">
+      <div id="v-cv-content">
         <div class="cv-layout">
           <div class="cv-panel">
             <div class="cv-panel-title">Experience</div>
-            
               <div class="cv-item">
                 <div class="cv-item-top">
                   <span class="cv-role">Full-Stack &amp; Desktop Application Builder</span>
@@ -814,7 +798,6 @@
           <div style="display:flex; flex-direction:column; gap:1.25rem;">
             <div class="cv-panel">
               <div class="cv-panel-title">Education</div>
-              
               <div class="cv-item">
                 <div class="cv-item-top">
                   <span class="cv-role">Self-Directed Systems &amp; Software Engineering</span>
@@ -835,244 +818,163 @@
   </section>
 
   <footer class="dark-footer" id="contact">
-    <div class="container" bis_skin_checked="1">
-      <div class="footer-cta-row" bis_skin_checked="1">
-        <div class="footer-big" id="v-footer-cta" bis_skin_checked="1">Let's Build Something Solid</div>
+    <div class="container">
+      <div class="footer-cta-row">
+        <div class="footer-big" id="v-footer-cta">Let's Build Something Solid</div>
         <a href="mailto:mainamelvin18@gmail.com" class="footer-btn" id="v-footer-link">Get In Touch</a>
       </div>
-      <div class="footer-bottom" bis_skin_checked="1">
+      <div class="footer-bottom">
         <span id="v-footer-copy">© 2026 Melvin. Built from first principles.</span>
         <span id="v-footer-email">mainamelvin18@gmail.com</span>
       </div>
     </div>
   </footer>
 
-  <!-- 16-Digit Passcode Gate -->
-  <div id="auth-modal" bis_skin_checked="1" class="">
-    <div class="auth-box" bis_skin_checked="1">
+  <div id="auth-modal">
+    <div class="auth-box">
       <h3>Master Editor Lock</h3>
       <p>Enter your 16-digit numeric passcode to unlock editing.</p>
       <input type="password" id="pin-16" inputmode="numeric" maxlength="16" placeholder="0000000000000000" oninput="updatePinCounter()" onkeydown="if(event.key==='Enter') verify16DigitPin()">
-      <div id="pin-counter" bis_skin_checked="1">16 / 16 digits</div>
-      <div class="auth-btns" bis_skin_checked="1">
+      <div id="pin-counter">16 / 16 digits</div>
+      <div class="auth-btns">
         <button type="button" class="btn-cancel" onclick="closeAuthModal()">Cancel</button>
         <button type="button" class="btn-unlock" onclick="verify16DigitPin()">Unlock</button>
       </div>
-      <div id="auth-error" bis_skin_checked="1"></div>
+      <div id="auth-error"></div>
     </div>
   </div>
 
-  <!-- Attachment Preview Modal -->
-  <div id="file-viewer-modal" bis_skin_checked="1">
-    <div class="viewer-box" bis_skin_checked="1">
-      <div class="viewer-head" bis_skin_checked="1">
+  <div id="file-viewer-modal">
+    <div class="viewer-box">
+      <div class="viewer-head">
         <h4 id="viewer-title">File Preview</h4>
         <button type="button" class="btn-cancel" style="padding:0.35rem 0.7rem; border:none; border-radius:6px; cursor:pointer;" onclick="closeFileViewer()">Close</button>
       </div>
-      <div id="viewer-content" bis_skin_checked="1"></div>
+      <div id="viewer-content"></div>
     </div>
   </div>
 
-  <!-- Master Dashboard -->
-  <div id="dashboard-modal" bis_skin_checked="1" class="">
-    <div class="dash-panel" bis_skin_checked="1">
-      <div class="dash-head" bis_skin_checked="1">
+  <div id="dashboard-modal">
+    <div class="dash-panel">
+      <div class="dash-head">
         <h2>Master Site Dashboard</h2>
         <button class="dash-close" onclick="lockAndCloseDashboard()">Lock &amp; Close</button>
       </div>
 
-      <div class="preset-bar" bis_skin_checked="1">
+      <div class="preset-bar">
         <button type="button" class="preset-chip" onclick="loadPreset('builder')">Preset: Software / Builder</button>
-        <button type="button" class="preset-chip" onclick="loadPreset('coach')">Preset: Coach / Mentor</button>
         <button type="button" class="preset-chip" onclick="loadPreset('blank')">Blank Slate</button>
       </div>
 
-      <div class="photo-box" bis_skin_checked="1">
+      <div class="photo-box">
         <span class="box-title">Your Portrait Photo</span>
-        <div class="field" bis_skin_checked="1">
+        <div class="field">
           <label>Pick Image From Phone / Device</label>
           <input type="file" accept="image/*" onchange="handlePhotoFile(event)">
         </div>
-        <div class="field" style="margin-bottom: 0;" bis_skin_checked="1">
+        <div class="field" style="margin-bottom: 0;">
           <label>Or Image URL / Local Filename (e.g., ./me.jpg)</label>
           <input type="text" id="in-portrait-url">
         </div>
       </div>
 
-      <div class="grid-2" bis_skin_checked="1">
-        <div class="field" bis_skin_checked="1"><label>Brand Name</label><input type="text" id="in-brand"></div>
-        <div class="field" bis_skin_checked="1"><label>Giant Hero Name / Title</label><input type="text" id="in-giant-text"></div>
+      <div class="grid-2">
+        <div class="field"><label>Brand Name</label><input type="text" id="in-brand"></div>
+        <div class="field"><label>Giant Hero Name / Title</label><input type="text" id="in-giant-text"></div>
       </div>
 
-      <div class="grid-2" bis_skin_checked="1">
-        <div class="field" bis_skin_checked="1"><label>Top-Right CTA Button</label><input type="text" id="in-nav-cta"></div>
-        <div class="field" bis_skin_checked="1"><label>Role Badges (Comma Separated)</label><input type="text" id="in-roles"></div>
+      <div class="grid-2">
+        <div class="field"><label>Top-Right CTA Button</label><input type="text" id="in-nav-cta"></div>
+        <div class="field"><label>Role Badges (Comma Separated)</label><input type="text" id="in-roles"></div>
       </div>
 
-      <div class="field" bis_skin_checked="1"><label>Top-Right Hero Note</label><textarea id="in-hero-note"></textarea></div>
-      <div class="field" bis_skin_checked="1"><label>Main Bio / Statement</label><textarea id="in-statement"></textarea></div>
+      <div class="field"><label>Top-Right Hero Note</label><textarea id="in-hero-note"></textarea></div>
+      <div class="field"><label>Main Bio / Statement</label><textarea id="in-statement"></textarea></div>
 
-      <div class="section-sep" bis_skin_checked="1">
+      <div class="section-sep">
         <span>Metrics</span>
         <button type="button" class="mini-add" onclick="addMetricRow()">+ Add Metric</button>
       </div>
-      <div id="dyn-stats" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="Node + JS"></div>
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Core Stack"></div>
-        </div>
-      </div><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="Electron"></div>
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Desktop Apps"></div>
-        </div>
-      </div><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="Prisma"></div>
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Data Layer"></div>
-        </div>
-      </div><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Value</label><input type="text" class="m-num" value="100%"></div>
-          <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Label</label><input type="text" class="m-lbl" value="Hands-On Execution"></div>
-        </div>
-      </div></div>
+      <div id="dyn-stats"></div>
 
-      <div class="section-sep" bis_skin_checked="1">
+      <div class="section-sep">
         <span>Highlights / Cards</span>
         <button type="button" class="mini-add" onclick="addCardRow()">+ Add Card</button>
       </div>
-      <div class="field" bis_skin_checked="1"><label>Section Heading</label><input type="text" id="in-pain-title"></div>
-      <div class="field" bis_skin_checked="1"><label>Section Subtext</label><textarea id="in-pain-sub"></textarea></div>
-      <div id="dyn-cards" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Badge / #</label><input type="text" class="c-icon" value="01"></div>
-          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="c-title" value="Desktop POS &amp; Inventory"></div>
-        </div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="c-desc" value="Real-time stock tracking and fast order workflows built for reliability."></div>
-      </div><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Badge / #</label><input type="text" class="c-icon" value="02"></div>
-          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="c-title" value="Multi-Vendor Marketplace"></div>
-        </div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="c-desc" value="Niche storefronts, merchant profiles, stories, subscriptions, and chat."></div>
-      </div><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Badge / #</label><input type="text" class="c-icon" value="03"></div>
-          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="c-title" value="Lean Cross-Platform UI"></div>
-        </div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="c-desc" value="Responsive layouts styled with Tailwind CSS and sharp system typography."></div>
-      </div></div>
+      <div class="field"><label>Section Heading</label><input type="text" id="in-pain-title"></div>
+      <div class="field"><label>Section Subtext</label><textarea id="in-pain-sub"></textarea></div>
+      <div id="dyn-cards"></div>
 
-      <!-- GitHub-Style Project & Document Attachment Builder -->
-      <div class="section-sep" bis_skin_checked="1"><span>Projects &amp; Documents (GitHub Style)</span></div>
-      <div class="field" bis_skin_checked="1"><label>Section Heading</label><input type="text" id="in-repos-heading"></div>
-      <div class="field" bis_skin_checked="1"><label>Section Subtext</label><input type="text" id="in-repos-sub"></div>
+      <div class="section-sep"><span>Projects &amp; Documents (GitHub Style)</span></div>
+      <div class="field"><label>Section Heading</label><input type="text" id="in-repos-heading"></div>
+      <div class="field"><label>Section Subtext</label><input type="text" id="in-repos-sub"></div>
 
-      <div class="dyn-row" bis_skin_checked="1">
-        <div class="grid-2" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Project / Doc Title</label><input type="text" id="repo-title" placeholder="e.g., Verae POS Architecture"></div>
-          <div class="field" bis_skin_checked="1"><label>Category Tag</label><input type="text" id="repo-tag" placeholder="e.g., Desktop / Docs"></div>
+      <div class="dyn-row">
+        <div class="grid-2">
+          <div class="field"><label>Project / Doc Title</label><input type="text" id="repo-title" placeholder="e.g., Verae POS Architecture"></div>
+          <div class="field"><label>Category Tag</label><input type="text" id="repo-tag" placeholder="e.g., Desktop / Docs"></div>
         </div>
-        <div class="field" bis_skin_checked="1"><label>Optional GitHub / External URL</label><input type="url" id="repo-url" placeholder="https://github.com/..."></div>
-        <div class="field" bis_skin_checked="1"><label>README / Summary Notes</label><textarea id="repo-notes" placeholder="Describe this project or document..."></textarea></div>
-        <div class="field" bis_skin_checked="1">
+        <div class="field"><label>Optional GitHub / External URL</label><input type="url" id="repo-url" placeholder="https://github.com/..."></div>
+        <div class="field"><label>README / Summary Notes</label><textarea id="repo-notes" placeholder="Describe this project or document..."></textarea></div>
+        <div class="field">
           <label>Attach Files &amp; Documents (Multiple Allowed)</label>
-          <input type="file" id="repo-files" multiple="">
+          <input type="file" id="repo-files" multiple>
         </div>
-        <div class="repo-add-row" bis_skin_checked="1">
+        <div class="repo-add-row">
           <button type="button" class="btn-ghost" onclick="addRepoItem()">+ Attach Project &amp; Files</button>
           <button type="button" class="repo-plus-btn" onclick="addRepoItem()" title="Add another project">+</button>
         </div>
       </div>
-      <div id="dyn-repos-list" bis_skin_checked="1"></div>
+      <div id="dyn-repos-list"></div>
 
-      <div class="section-sep" bis_skin_checked="1">
+      <div class="section-sep">
         <span>Framework / Method Items</span>
         <button type="button" class="mini-add" onclick="addMediaRow()">+ Add Item</button>
       </div>
-      <div class="grid-2" bis_skin_checked="1">
-        <div class="field" bis_skin_checked="1"><label>Framework Pill</label><input type="text" id="in-method-pill"></div>
-        <div class="field" bis_skin_checked="1"><label>Framework Heading</label><input type="text" id="in-method-title"></div>
+      <div class="grid-2">
+        <div class="field"><label>Framework Pill</label><input type="text" id="in-method-pill"></div>
+        <div class="field"><label>Framework Heading</label><input type="text" id="in-method-title"></div>
       </div>
-      <div id="dyn-media" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Image URL / Path</label><input type="text" class="md-img" value="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&amp;fit=crop&amp;w=800&amp;q=80"></div>
-          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="md-title" value="Rapid Prototyping &amp; Iteration"></div>
-        </div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="md-desc" value="Test core flows early and refine interfaces with real usage."></div>
-      </div><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Image URL / Path</label><input type="text" class="md-img" value="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=800&amp;q=80"></div>
-          <div class="field" bis_skin_checked="1"><label>Title</label><input type="text" class="md-title" value="Production Polish &amp; Export"></div>
-        </div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Description</label><input type="text" class="md-desc" value="Keep code portable, readable, and easy to update anytime."></div>
-      </div></div>
+      <div id="dyn-media"></div>
 
-      <!-- CV / Resume Builder -->
-      <div class="section-sep" bis_skin_checked="1"><span>CV / Resume Details</span></div>
-      <div class="field" bis_skin_checked="1"><label>CV Section Heading</label><input type="text" id="in-cv-heading"></div>
-      <div class="field" bis_skin_checked="1"><label>CV Headline / Summary</label><textarea id="in-cv-summary" placeholder="Short professional summary shown on the homepage CV section..."></textarea></div>
-      <div class="field" bis_skin_checked="1"><label>Skills (Comma Separated)</label><input type="text" id="in-cv-skills" placeholder="e.g., JavaScript, Node.js, Electron, Prisma"></div>
+      <div class="section-sep"><span>CV / Resume Details</span></div>
+      <div class="field"><label>CV Section Heading</label><input type="text" id="in-cv-heading"></div>
+      <div class="field"><label>CV Headline / Summary</label><textarea id="in-cv-summary" placeholder="Short professional summary shown on the homepage CV section..."></textarea></div>
+      <div class="field"><label>Skills (Comma Separated)</label><input type="text" id="in-cv-skills" placeholder="e.g., JavaScript, Node.js, Electron, Prisma"></div>
 
-      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;" bis_skin_checked="1">
+      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;">
         <span>CV Experience</span>
         <button type="button" class="mini-add" onclick="addCvExperienceRow()">+ Add Experience</button>
       </div>
-      <div id="dyn-cv-experience" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Role / Title</label><input type="text" class="cv-ex-role" value="Full-Stack &amp; Desktop Application Builder"></div>
-          <div class="field" bis_skin_checked="1"><label>Organization / Company</label><input type="text" class="cv-ex-org" value="Independent / Studio // 01"></div>
-        </div>
-        <div class="field" bis_skin_checked="1"><label>Period</label><input type="text" class="cv-ex-period" value="2024 - Present" placeholder="e.g., 2024 - Present"></div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Details</label><input type="text" class="cv-ex-desc" value="Built desktop POS inventory systems, marketplace workflows, and custom web integrations."></div>
-      </div></div>
+      <div id="dyn-cv-experience"></div>
 
-      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;" bis_skin_checked="1">
+      <div class="section-sep" style="margin-top:0.75rem; padding-top:0.65rem; border-top-style:dashed;">
         <span>CV Education</span>
         <button type="button" class="mini-add" onclick="addCvEducationRow()">+ Add Education</button>
       </div>
-      <div id="dyn-cv-education" bis_skin_checked="1"><div class="dyn-row" bis_skin_checked="1">
-        <button type="button" class="dyn-remove" onclick="this.parentElement.remove()">Remove</button>
-        <div class="grid-2" style="margin-top:0.35rem;" bis_skin_checked="1">
-          <div class="field" bis_skin_checked="1"><label>Degree / Program</label><input type="text" class="cv-ed-degree" value="Self-Directed Systems &amp; Software Engineering"></div>
-          <div class="field" bis_skin_checked="1"><label>Institution / School</label><input type="text" class="cv-ed-inst" value="Applied Builds &amp; Documentation"></div>
-        </div>
-        <div class="field" bis_skin_checked="1"><label>Period</label><input type="text" class="cv-ed-period" value="Ongoing" placeholder="e.g., 2020 - 2023"></div>
-        <div class="field" style="margin-bottom:0;" bis_skin_checked="1"><label>Notes</label><input type="text" class="cv-ed-desc" value="Hands-on architecture across web frontends, backend APIs, and relational databases."></div>
-      </div></div>
+      <div id="dyn-cv-education"></div>
 
-      <div class="section-sep" bis_skin_checked="1"><span>Footer &amp; Contact</span></div>
-      <div class="grid-2" bis_skin_checked="1">
-        <div class="field" bis_skin_checked="1"><label>Footer CTA Text</label><input type="text" id="in-footer-cta"></div>
-        <div class="field" bis_skin_checked="1"><label>Contact Email</label><input type="text" id="in-footer-email"></div>
+      <div class="section-sep"><span>Footer &amp; Contact</span></div>
+      <div class="grid-2">
+        <div class="field"><label>Footer CTA Text</label><input type="text" id="in-footer-cta"></div>
+        <div class="field"><label>Contact Email</label><input type="text" id="in-footer-email"></div>
       </div>
-      <div class="field" bis_skin_checked="1"><label>Footer Copyright</label><input type="text" id="in-footer-copy"></div>
+      <div class="field"><label>Footer Copyright</label><input type="text" id="in-footer-copy"></div>
 
-      <div class="section-sep" bis_skin_checked="1"><span>Set New 16-Digit Passcode</span></div>
-      <div class="field" bis_skin_checked="1">
+      <div class="section-sep"><span>Set New 16-Digit Passcode</span></div>
+      <div class="field">
         <label>Enter a new 16-digit passcode to save it immediately in this browser</label>
-        <div style="display:flex; gap:0.5rem;" bis_skin_checked="1">
+        <div style="display:flex; gap:0.5rem;">
           <input type="text" id="new-pin-input" inputmode="numeric" maxlength="16" placeholder="16 digits...">
           <button type="button" class="btn-ghost" onclick="saveNew16DigitPin()">Update PIN</button>
         </div>
       </div>
 
-      <div class="dash-actions" bis_skin_checked="1">
+      <div class="dash-actions">
         <button type="button" class="btn-save" onclick="applyDashboard()">Apply &amp; Preview</button>
         <button type="button" class="btn-copy" onclick="copyUpdatedHTML()">Copy Updated index.html</button>
       </div>
-      <div id="dash-status" bis_skin_checked="1"></div>
+      <div id="dash-status"></div>
     </div>
   </div>
 
@@ -1089,61 +991,6 @@
     }
 
     const PRESETS = {
-      coach: {
-        brand: "MindEdge",
-        giantText: "DAVID MILLER",
-        navCta: "Book Free Call",
-        roles: ["Mindset Mentor", "Confidence Coach", "Growth Partner"],
-        portrait: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
-        heroNote: "Helping high-performers break through hesitation, build clarity, and ship bold work.",
-        statement: "As a certified mindset and performance coach, I've helped 150+ professionals overcome self-sabotage, reclaim their confidence, and create lasting habits for high performance.",
-        stats: [
-          { num: "500+", lbl: "Happy Clients" },
-          { num: "10+", lbl: "Countries Coached" },
-          { num: "1000+", lbl: "Hours of 1:1 Coaching" },
-          { num: "15+", lbl: "Years of Experience" }
-        ],
-        painTitle: "Feeling Stuck, But Know You're Meant for More?",
-        painSub: "You've achieved a lot, yet something still feels missing. If you're caught in overthinking, second-guessing, or stalled momentum, a structured shift changes everything.",
-        cards: [
-          { icon: "01", title: "Stuck in Overthinking & Self-Doubt", desc: "Turning every decision into a loop instead of executing with calm conviction." },
-          { icon: "02", title: "Procrastinating on Big Goals", desc: "Delaying high-leverage work while staying busy with low-impact tasks." },
-          { icon: "03", title: "Burnout & Inconsistent Focus", desc: "Sprinting in bursts and losing rhythm when energy and clarity dip." }
-        ],
-        reposHeading: "Projects & Documents",
-        reposSub: "Attached repositories, specifications, notes, and downloadable files.",
-        repos: [],
-        methodPill: "The Clarity Shift Framework",
-        methodTitle: "A Practical System That Turns Intent Into Daily Execution",
-        media: [
-          { img: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80", title: "Focused Strategy & Audits", desc: "Pinpoint bottlenecks fast and build a clear weekly execution roadmap." },
-          { img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80", title: "Consistent Accountability", desc: "Lock in repeatable routines so progress compounds every single week." }
-        ],
-        cv: {
-          heading: "Curriculum Vitae",
-          summary: "Certified mindset and performance coach focused on executive clarity, habit architecture, and high-trust client transformations.",
-          skills: ["1:1 Coaching", "Habit Architecture", "Leadership Clarity", "Public Speaking"],
-          experience: [
-            {
-              role: "Lead Performance Coach",
-              org: "MindEdge Advisory",
-              period: "2020 - Present",
-              desc: "Guided founders and senior professionals through structured execution routines and decision clarity."
-            }
-          ],
-          education: [
-            {
-              degree: "Certified Performance & Mindset Practitioner",
-              institution: "International Coaching Institute",
-              period: "2018",
-              desc: "Behavioral change frameworks and structured goal-setting systems."
-            }
-          ]
-        },
-        footerCta: "Contact Me · Let's Build",
-        footerEmail: "hello@example.com",
-        footerCopy: "© 2026 MindEdge. All rights reserved."
-      },
       builder: {
         brand: "STUDIO // 01",
         giantText: "MELVIN",
@@ -1196,7 +1043,7 @@
           ]
         },
         footerCta: "Let's Build Something Solid",
-        footerEmail: "hello@example.com",
+        footerEmail: "mainamelvin18@gmail.com",
         footerCopy: "© 2026 Melvin. Built from first principles."
       },
       blank: {
@@ -1230,7 +1077,7 @@
       }
     };
 
-    let currentState = JSON.parse(JSON.stringify(PRESETS.coach));
+    let currentState = JSON.parse(JSON.stringify(PRESETS.builder));
     let draftRepos = [];
     let pendingPortraitDataUrl = null;
     let isUnlocked = false;
@@ -1457,7 +1304,6 @@
       renderCvSection(data.cv);
     }
 
-    /* Hidden Trigger & 16-Digit Passcode Logic */
     function requestMasterAccess() {
       if (isUnlocked) {
         openDashboard();
@@ -1512,7 +1358,6 @@
       document.getElementById("dash-status").innerText = "Updated 16-digit passcode saved for this browser.";
     }
 
-    /* Dashboard Populate & Dynamic Rows */
     function populateDashboard(data) {
       pendingPortraitDataUrl = null;
       draftRepos = JSON.parse(JSON.stringify(data.repos || []));
@@ -1826,24 +1671,121 @@
       renderSite(currentState);
 
       const clone = document.documentElement.cloneNode(true);
+
       clone.querySelector("#dashboard-modal").classList.remove("open");
       clone.querySelector("#auth-modal").classList.remove("open");
       clone.querySelector("#file-viewer-modal").classList.remove("open");
       clone.querySelector("#dash-status").innerText = "";
+
+      const scripts = clone.querySelectorAll("script");
+      let mainScript = null;
+      scripts.forEach(s => { if (s.textContent.includes("const PRESETS =")) mainScript = s; });
+
+      if (mainScript) {
+        let js = mainScript.textContent;
+
+        const builderState = JSON.stringify(currentState, null, 6)
+          .replace(/<\/script>/gi, "<\\/script>");
+
+        js = js.replace(
+          /builder:\s*\{[\s\S]*?\n\s*\},\s*(?=blank:|}\s*;)/,
+          "builder: " + builderState + ",\n      "
+        );
+
+        js = js.replace(
+          /let currentState = JSON\.parse\(JSON\.stringify\(PRESETS\.[a-zA-Z]+\)\);/,
+          "let currentState = JSON.parse(JSON.stringify(PRESETS.builder));"
+        );
+
+        js = js.replace(
+          /try\s*\{\s*const saved = localStorage\.getItem\("lockedPortfolioState"\);\s*if \(saved\) currentState = JSON\.parse\(saved\);\s*\}\s*catch \(e\) \{\}/,
+          "/* Baked state is authoritative; localStorage restore disabled. */"
+        );
+
+        mainScript.textContent = js;
+      }
+
+      const setText = (id, val) => {
+        const el = clone.querySelector("#" + id);
+        if (el) el.textContent = val || "";
+      };
+      setText("v-brand", currentState.brand);
+      setText("v-giant-text", currentState.giantText);
+      setText("v-nav-cta", currentState.navCta || "Contact");
+      setText("v-hero-note", currentState.heroNote);
+      setText("v-statement", currentState.statement);
+      setText("v-pain-title", currentState.painTitle);
+      setText("v-pain-sub", currentState.painSub);
+      setText("v-repos-heading", currentState.reposHeading);
+      setText("v-repos-sub", currentState.reposSub);
+      setText("v-method-pill", currentState.methodPill);
+      setText("v-method-title", currentState.methodTitle);
+      setText("v-footer-cta", currentState.footerCta);
+      setText("v-footer-email", currentState.footerEmail);
+      setText("v-footer-copy", currentState.footerCopy);
+
+      const statsEl = clone.querySelector("#v-stats");
+      if (statsEl) {
+        statsEl.innerHTML = (currentState.stats || [])
+          .map(s => `<div><div class="stat-num">${escapeHtml(s.num)}</div><div class="stat-lbl">${escapeHtml(s.lbl)}</div></div>`)
+          .join("");
+      }
+
+      const cardsEl = clone.querySelector("#v-cards");
+      if (cardsEl) {
+        cardsEl.innerHTML = (currentState.cards || [])
+          .map((c, idx) => `
+            <article class="card-light">
+              <div class="card-icon">${escapeHtml(c.icon || String(idx + 1).padStart(2, "0"))}</div>
+              <h3>${escapeHtml(c.title)}</h3>
+              <p>${escapeHtml(c.desc)}</p>
+            </article>`)
+          .join("");
+      }
+
+      const mediaEl = clone.querySelector("#v-media");
+      if (mediaEl) {
+        mediaEl.innerHTML = (currentState.media || [])
+          .map(m => `
+            <article class="media-card">
+              ${m.img ? `<img src="${escapeAttr(m.img)}" alt="${escapeAttr(m.title)}" />` : ""}
+              <h4>${escapeHtml(m.title)}</h4>
+              <p>${escapeHtml(m.desc)}</p>
+            </article>`)
+          .join("");
+      }
+
+      const rolesEl = clone.querySelector("#v-roles");
+      if (rolesEl) {
+        rolesEl.innerHTML = (currentState.roles || [])
+          .filter(r => r && r.trim())
+          .map(r => `<span class="role-badge">${escapeHtml(r.trim())}</span>`)
+          .join("");
+      }
+
+      const portraitEl = clone.querySelector("#v-portrait");
+      if (portraitEl) {
+        if (currentState.portrait) {
+          portraitEl.setAttribute("src", currentState.portrait);
+          portraitEl.style.display = "block";
+        } else {
+          portraitEl.style.display = "none";
+        }
+      }
+
       const fullHTML = "<!DOCTYPE html>\n" + clone.outerHTML;
 
       navigator.clipboard.writeText(fullHTML).then(() => {
-        document.getElementById("dash-status").innerText = "Updated index.html copied! Paste into index.html in Acode and Save.";
+        document.getElementById("dash-status").innerText =
+          "Copied! Paste into index.html, save, and push to GitHub.";
       }).catch(() => {
-        document.getElementById("dash-status").innerText = "Clipboard blocked in preview—open in browser to copy.";
+        document.getElementById("dash-status").innerText =
+          "Clipboard blocked — open the page in a browser (not an in-app preview) and try again.";
       });
     }
 
     window.addEventListener("DOMContentLoaded", () => {
-      try {
-        const saved = localStorage.getItem("lockedPortfolioState");
-        if (saved) currentState = JSON.parse(saved);
-      } catch (e) {}
+      /* Baked state is authoritative; localStorage restore disabled. */
       renderSite(currentState);
 
       document.getElementById("secret-trigger").addEventListener("dblclick", requestMasterAccess);
@@ -1851,6 +1793,5 @@
     });
   </script>
 
-
-
-</body></html>
+</body>
+</html>
